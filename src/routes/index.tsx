@@ -2,6 +2,9 @@ import type * as React from "react";
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useTransform, animate, useInView as useInViewFM } from "framer-motion";
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { Bot, CreditCard, Activity, ShieldCheck, Zap } from "lucide-react";
+import { ConnectWalletButton } from "@/components/connect-wallet";
+import { PhantomIcon, SolflareIcon } from "@/components/wallet-icons";
 const MEDIA = "https://qclay.design/lovable/codeba/";
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
 const BARS = "https://qclay.design/lovable/codeba/bars/";
@@ -85,7 +88,8 @@ function Index() {
             </a>
           ))}
         </nav>
-        <div className="ml-auto hidden md:block anim-pop" style={{ animationDelay: "900ms" }}>
+        <div className="ml-auto hidden md:flex items-center gap-3 anim-pop" style={{ animationDelay: "900ms" }}>
+          <ConnectWalletButton />
           <Link to="/dashboard" className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
             Dashboard
           </Link>
@@ -128,9 +132,12 @@ function Index() {
               </a>
             ))}
           </nav>
-          <Link to="/dashboard" onClick={() => setMenuOpen(false)} className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium text-center">
-            Dashboard
-          </Link>
+          <div className="mt-auto flex flex-col gap-3">
+            <ConnectWalletButton className="w-full justify-center h-12 text-base" />
+            <Link to="/dashboard" onClick={() => setMenuOpen(false)} className="bg-white text-black rounded-lg py-4 text-base font-medium text-center">
+              Dashboard
+            </Link>
+          </div>
         </div>
       )}
 
@@ -143,11 +150,11 @@ function Index() {
               <img src={macDotUrl} alt="" width={60} height={12} />
             </div>
             <div className="flex items-center gap-2 sm:gap-4">
-              <ToolIcon src={typeUrl} className="anim-rise" style={{ animationDelay: "1140ms" }} />
-              <ToolIcon src={imagePlusUrl} className="anim-rise" style={{ animationDelay: "1200ms" }} />
-              <ToolIcon src={mousePointerUrl} className="anim-rise" style={{ animationDelay: "1260ms" }} />
-              <ToolIcon src={squareUrl} className="anim-rise" style={{ animationDelay: "1320ms" }} />
-              <ToolIcon src={plusUrl} className="anim-rise" style={{ animationDelay: "1380ms" }} />
+              <ToolLucide Icon={Bot} className="anim-rise" style={{ animationDelay: "1140ms" }} />
+              <ToolLucide Icon={CreditCard} className="anim-rise" style={{ animationDelay: "1200ms" }} />
+              <ToolLucide Icon={Activity} className="anim-rise" style={{ animationDelay: "1260ms" }} />
+              <ToolLucide Icon={ShieldCheck} className="anim-rise" style={{ animationDelay: "1320ms" }} />
+              <ToolLucide Icon={Zap} className="anim-rise" style={{ animationDelay: "1380ms" }} />
             </div>
             <div className="flex-1 flex items-center justify-end gap-4">
               <button className="bg-blue-500 hover:bg-blue-600 text-white text-sm font-medium rounded-[10px] px-4 py-1.5 transition-colors anim-pop" style={{ animationDelay: "1440ms" }}>
@@ -564,10 +571,21 @@ relayr.defineAction('draw', {
               <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
                 <div className="w-16 h-full bg-stone-950 rounded-full" />
               </div>,
-              <div key="logos" className="px-6 py-2 bg-stone-200/60 rounded-xl flex gap-10 items-center">
-                <img src={figmaLogoUrl} alt="Figma" className="h-8 w-auto" />
-                <img src={logo2Url} alt="Partner" className="h-8 w-auto" />
-                <img src={logo3Url} alt="Partner" className="h-8 w-auto" />
+              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-8 items-center">
+                <span className="flex items-center gap-2 text-stone-950">
+                  <SolanaMark className="h-6 w-6" />
+                  <span className="text-base font-semibold tracking-tight">Solana</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <PhantomIcon size={22} className="rounded" />
+                  <span className="text-base font-semibold tracking-tight">Phantom</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <SolflareIcon size={22} className="rounded" />
+                  <span className="text-base font-semibold tracking-tight">Solflare</span>
+                </span>
               </div>,
             ].map((child, i) => (
               <motion.div
@@ -1128,6 +1146,29 @@ function ToolIcon({ src, className, style }: { src: string; className?: string; 
   return (
     <div className={`size-9 relative bg-white/10 rounded-lg flex items-center justify-center ${className ?? ""}`} style={style}>
       <img src={src} alt="" width={20} height={20} />
+    </div>
+  );
+}
+
+function SolanaMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 397 311" className={className} xmlns="http://www.w3.org/2000/svg" aria-label="Solana">
+      <defs>
+        <linearGradient id="sol-g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#9945FF" />
+          <stop offset="50%" stopColor="#19FB9B" />
+          <stop offset="100%" stopColor="#14F195" />
+        </linearGradient>
+      </defs>
+      <path fill="url(#sol-g)" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h318c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8h-318c-5.8 0-8.7-7-4.6-11.1l62.7-62.7zM64.6 3.8C67.1 1.4 70.4 0 73.8 0h318c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8h-318c-5.8 0-8.7-7-4.6-11.1L64.6 3.8zM333.7 120.1c-2.4-2.4-5.7-3.8-9.2-3.8h-318c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h318c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z" />
+    </svg>
+  );
+}
+
+function ToolLucide({ Icon, className, style }: { Icon: React.ComponentType<{ className?: string; size?: number }>; className?: string; style?: React.CSSProperties }) {
+  return (
+    <div className={`size-9 relative bg-white/10 rounded-lg flex items-center justify-center text-neutral-100 ${className ?? ""}`} style={style}>
+      <Icon size={18} className="opacity-90" />
     </div>
   );
 }
