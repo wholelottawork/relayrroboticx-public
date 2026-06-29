@@ -1285,9 +1285,9 @@ function FeatureCards() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.3 }}
         >
           {[
-            { icon: typeUrl, label: "Payments", active: true },
-            { icon: imagePlusUrl, label: "Access sessions" },
-            { icon: squareUrl, label: "Proof-of-action" },
+            { icon: typeUrl, label: "Card processor", active: true },
+            { icon: imagePlusUrl, label: "Wallet checkout" },
+            { icon: squareUrl, label: "Per-action billing" },
           ].map((it) => (
             <motion.div
               key={it.label}
