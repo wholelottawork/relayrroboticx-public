@@ -42,8 +42,8 @@ const barUrls: string[] = [0, 1, 2, 3, 4, 5].map((i) => `${BARS}bar${i}.svg`);
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "E-Endless — The easiest way to build your design products" },
-      { name: "description", content: "AI-powered content and design creator for content and marketing teams." },
+      { title: "RELAYR — The Payments & Access Layer for Robots" },
+      { name: "description", content: "Stripe for Robots — drop-in SDK for per-action billing, live access sessions, token rewards, and instant settlement on Solana." },
     ],
   }),
   component: Index,
