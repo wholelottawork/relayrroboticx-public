@@ -19,7 +19,8 @@ const dashCard3 = { url: MEDIA + "Card_3.png" };
 const dashCard3Pink = { url: MEDIA + "Card_3pink.png" };
 const dashCard4 = { url: MEDIA + "Card_4.png" };
 const dashCard5 = { url: MEDIA + "Card_5.png" };
-const logoUrl = ICONS + "Logo.svg";
+import relayrLogoAsset from "@/assets/relayr-logo.png.asset.json";
+const logoUrl = relayrLogoAsset.url;
 const logo2Url = ICONS + "Logo2.svg";
 const logo3Url = ICONS + "Logo3.svg";
 const macDotUrl = ICONS + "MacDot.svg";
@@ -1005,7 +1006,7 @@ relayr.defineAction('draw', {
       {/* Final CTA */}
       <section className="relative overflow-hidden bg-black">
         <div className="absolute inset-0 z-0 opacity-60">
-          <SplineScene url="https://my.spline.design/robotarm-md79MKL4l51462PQNLJoh4z4/" className="w-full h-full bg-blue-500" />
+          <SplineScene url="https://prod.spline.design/gaIU8UhKBOPeyrVU/scene.splinecode" className="w-full h-full bg-blue-500" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-5 py-32 flex flex-col items-center text-center gap-10">
           <WordsReveal as="h2" className="text-5xl sm:text-7xl text-neutral-100 leading-tight max-w-4xl" text="Turn your robot into a paid product today" step={0.07} />

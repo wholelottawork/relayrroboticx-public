@@ -38,7 +38,8 @@ import {
 } from "lucide-react";
 
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
-const logoUrl = ICONS + "Logo.svg";
+import relayrLogoAsset from "@/assets/relayr-logo.png.asset.json";
+const logoUrl = relayrLogoAsset.url;
 
 export const Route = createFileRoute("/dashboard")({
   head: () => ({
