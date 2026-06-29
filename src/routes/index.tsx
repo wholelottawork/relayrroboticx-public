@@ -485,24 +485,24 @@ relayr.defineAction('draw', {
         <div className="max-w-7xl mx-auto px-5 flex flex-col gap-3 lg:gap-5">
           <div className="flex flex-col lg:flex-row w-full gap-3 lg:gap-4">
             <PillReveal delay={0.3}>
-              <Pill label="Operators and Users" icon={usersRoundUrl} bg="#D0C9B9" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Pay — per-action billing" icon={copyUrl} bg="#D0C9B9" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
             </PillReveal>
             <PillReveal delay={0.4}>
-              <Pill label="Proof-of-action" icon={imagePlusUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
+              <Pill label="Access — live video + control" icon={imagePlusUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
             </PillReveal>
             <PillReveal delay={0.5}>
-              <Pill label="Instant payout" icon={copyUrl} bg="#F7C8FF" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Proof — on-chain receipts" icon={webhookUrl} bg="#F7C8FF" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
             </PillReveal>
           </div>
           <div className="flex flex-col lg:flex-row w-full gap-3 lg:gap-4">
             <PillReveal delay={0.4}>
-              <Pill label="Validators" icon={usersRoundUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
+              <Pill label="Rewards — RLY for engagement" icon={usersRoundUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
             </PillReveal>
             <PillReveal delay={0.5}>
-              <Pill label="View SDK" icon={codeXmlUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
+              <Pill label="Solana settlement" icon={codeXmlUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
             </PillReveal>
             <PillReveal delay={0.6}>
-              <Pill label="On-chain settle" icon={webhookUrl} bg="#81FFBD" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Verified-trust badge" icon={checkMarkUrl} bg="#81FFBD" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
             </PillReveal>
           </div>
 
