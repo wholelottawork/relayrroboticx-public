@@ -1726,10 +1726,10 @@ function FeatureCards() {
       >
         <div className="flex items-start justify-between p-6 pb-0">
           <div>
-            <WordsReveal as="p" className="text-2xl opacity-40 text-neutral-900" text="Missing: proof & trust" delay={0.6} step={0.08} />
+            <WordsReveal as="p" className="text-2xl opacity-40 text-white" text="Missing: proof & trust" delay={0.6} step={0.08} />
             <WordsReveal
               as="h3"
-              className="mt-1 text-neutral-900 leading-tight text-[36px] font-normal [font-family:'Inter_Tight',sans-serif]"
+              className="mt-1 text-white leading-tight text-[36px] font-normal [font-family:'Inter_Tight',sans-serif]"
               text="Disputes without a receipt"
               delay={0.85}
               step={0.07}
