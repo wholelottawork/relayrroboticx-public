@@ -1165,7 +1165,7 @@ function SolanaMark({ className }: { className?: string }) {
   );
 }
 
-
+function ToolLucide({ Icon, className, style }: { Icon: React.ComponentType<{ className?: string; size?: number }>; className?: string; style?: React.CSSProperties }) {
   return (
     <div className={`size-9 relative bg-white/10 rounded-lg flex items-center justify-center text-neutral-100 ${className ?? ""}`} style={style}>
       <Icon size={18} className="opacity-90" />
