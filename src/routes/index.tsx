@@ -60,6 +60,20 @@ const navItems = [
   { label: "Roadmap", active: false },
 ];
 
+function SplineScene({ url }: { url: string }) {
+  const [Component, setComponent] = useState<any>(null);
+  useEffect(() => {
+    import("@splinetool/react-spline").then((m) => setComponent(() => m.default));
+  }, []);
+  if (!Component) return <div className="w-full aspect-[3/4] bg-neutral-900 rounded-3xl overflow-hidden" />;
+  return (
+    <div className="rounded-3xl overflow-hidden bg-neutral-900 aspect-[3/4]">
+      <Component scene={url} className="w-full h-full" />
+    </div>
+  );
+}
+
+
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [heroReady, setHeroReady] = useState(false);
