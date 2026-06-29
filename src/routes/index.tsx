@@ -280,20 +280,21 @@ function Index() {
                 </motion.div>
 
 
-                {/* Card 2 - Pink */}
+                {/* Card 2 - Paid actions video */}
                 <motion.div
                   className="w-36 h-60 relative rounded-2xl overflow-hidden flex flex-col justify-center items-center"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.24, ease: "easeOut" }}
                 >
-                  <img src={dashCard3Pink.url} alt="" className="absolute inset-0 w-full h-full object-cover z-0" />
+                  <video src={paymentKeyVideo.url} autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0" />
+                  <div className="absolute inset-0 z-[1] rounded-2xl border border-white/20 bg-black/40 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.3)]" />
                   <div className="relative z-10 flex flex-col items-center">
-                    <span className="text-3xl font-medium text-neutral-900">
+                    <span className="text-3xl font-medium text-white">
                       <CountUpInView end={8000} duration={1200} delay={360} active={heroReady} />
                     </span>
                     <motion.span
-                      className="text-sm text-neutral-900/60 mt-1"
+                      className="text-sm text-white/70 mt-1"
                       initial={{ opacity: 0, y: 10 }}
                       animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
                       transition={{ duration: 0.3, delay: 0.42, ease: "easeOut" }}
