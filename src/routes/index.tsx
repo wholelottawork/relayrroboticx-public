@@ -1114,13 +1114,13 @@ function SectionHeader() {
         <WordsReveal
           as="h2"
           className="text-4xl leading-tight text-neutral-100 font-normal"
-          text="Drop in the SDK once and turn your robot into a paid, on-chain product. Payments, sessions, proof and rewards — handled. You keep the robot, RELAYR runs the rails."
+          text="Robot operators have no easy way to get paid. Every operator hits the same wall — payments, low-latency streaming, access control, fraud protection, and rewards. That's months of work unrelated to robotics."
         />
         <div className="flex items-center gap-4">
           <button className="bg-white text-black rounded-xl px-5 py-4 text-[15px] font-medium hover:bg-neutral-200 transition-colors">
-            Get the SDK now
+            See the Operator Console
           </button>
-          <span className="md:hidden text-base text-neutral-500">Built for robotics</span>
+          <span className="md:hidden text-base text-neutral-500">The Problem</span>
         </div>
       </motion.div>
       <motion.p
@@ -1130,7 +1130,7 @@ function SectionHeader() {
         transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
         className="hidden md:block text-xl text-neutral-500 text-right shrink-0"
       >
-        Built for robotics
+        The Problem
       </motion.p>
     </div>
   );
