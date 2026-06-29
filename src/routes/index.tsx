@@ -1114,13 +1114,11 @@ function PricingPlan({
           </motion.div>
         ))}
       </div>
-      <motion.button
-        className={`w-full py-4 rounded-xl font-medium mt-10 ${ctaClass}`}
-        variants={item}
-        transition={{ duration: 0.55, ease: "easeOut" }}
-      >
-        {cta}
-      </motion.button>
+      <motion.div variants={item} transition={{ duration: 0.55, ease: "easeOut" }} className="mt-10">
+        <Link to="/dashboard" className={`block w-full py-4 rounded-xl font-medium text-center ${ctaClass}`}>
+          {cta}
+        </Link>
+      </motion.div>
     </motion.div>
   );
 }
