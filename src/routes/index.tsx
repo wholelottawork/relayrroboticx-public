@@ -460,13 +460,13 @@ function Index() {
                   className="mt-12 text-xl opacity-60 text-neutral-100 leading-relaxed whitespace-pre-wrap font-mono"
                   delay={1.2}
                   speed={18}
-                  text={`color: var(--Black-on-White, #1A1A1A);
-font-variant-numeric: lining-nums proportional-nums;
-font-family: Manrope;
-font-size: 12px;
-font-style: normal;
-font-weight: 500;
-line-height: normal;`}
+                  text={`import { Relayr } from '@relayr/sdk';
+const relayr = new Relayr({ operatorWallet, robotId });
+
+relayr.onPaidAction('draw', async (cmd, ctx) => {
+  await myRobot.draw(cmd.image);
+  return ctx.proof({ outcome: 'success', clip: ctx.cameraClip });
+});`}
                 />
               </div>
             </div>
