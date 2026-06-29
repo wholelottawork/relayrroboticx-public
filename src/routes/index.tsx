@@ -1150,7 +1150,22 @@ function ToolIcon({ src, className, style }: { src: string; className?: string; 
   );
 }
 
-function ToolLucide({ Icon, className, style }: { Icon: React.ComponentType<{ className?: string; size?: number }>; className?: string; style?: React.CSSProperties }) {
+function SolanaMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 397 311" className={className} xmlns="http://www.w3.org/2000/svg" aria-label="Solana">
+      <defs>
+        <linearGradient id="sol-g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#9945FF" />
+          <stop offset="50%" stopColor="#19FB9B" />
+          <stop offset="100%" stopColor="#14F195" />
+        </linearGradient>
+      </defs>
+      <path fill="url(#sol-g)" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h318c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8h-318c-5.8 0-8.7-7-4.6-11.1l62.7-62.7zM64.6 3.8C67.1 1.4 70.4 0 73.8 0h318c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8h-318c-5.8 0-8.7-7-4.6-11.1L64.6 3.8zM333.7 120.1c-2.4-2.4-5.7-3.8-9.2-3.8h-318c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h318c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z" />
+    </svg>
+  );
+}
+
+
   return (
     <div className={`size-9 relative bg-white/10 rounded-lg flex items-center justify-center text-neutral-100 ${className ?? ""}`} style={style}>
       <Icon size={18} className="opacity-90" />
