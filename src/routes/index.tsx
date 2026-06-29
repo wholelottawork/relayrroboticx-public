@@ -194,58 +194,61 @@ function Index() {
               <img src={searchUrl} alt="" width={20} height={20} className="absolute left-4 top-1/2 -translate-y-1/2 z-20 anim-pop" style={{ animationDelay: "1500ms" }} />
             </div>
             <div
-              className="w-full max-w-[1124px] h-[465px] mx-auto bg-black rounded-[20px] outline outline-[1.4px] outline-neutral-100/10 flex overflow-hidden relative z-10 anim-rise"
+              className="w-full max-w-[1124px] h-[465px] mx-auto bg-[#0F0D0F] rounded-[20px] outline outline-[1.4px] outline-neutral-100/10 flex overflow-hidden relative z-10 anim-rise"
               style={{ animationDelay: "2100ms" }}
             >
-              {/* Left sidebar */}
-              <aside className="w-56 shrink-0 h-full relative bg-black">
+              {/* Left sidebar — Operator Console */}
+              <aside className="w-60 shrink-0 h-full relative bg-black/60 border-r border-white/10 flex flex-col">
                 <motion.div
-                  className="flex items-center gap-5 px-4 py-5"
+                  className="flex items-center gap-2 px-4 py-5 border-b border-white/10"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.06, ease: "easeOut" }}
                 >
-                  <span className="text-sm font-medium text-neutral-100">Layers</span>
-                  <span className="text-sm font-medium text-neutral-100 opacity-30">Assets</span>
+                  <span className="w-7 h-7 rounded-md bg-blue-500/15 border border-blue-400/30 flex items-center justify-center">
+                    <Bot className="w-4 h-4 text-blue-300" />
+                  </span>
+                  <span className="text-sm font-medium text-neutral-100 tracking-tight">Operator Console</span>
                 </motion.div>
-                <div className="flex flex-col gap-4 p-4 w-[calc(100%+1rem)] -ml-4 pl-8 border-t border-white/10">
+                <nav className="flex flex-col gap-1 p-3">
                   {[
-                    <img key="d1" src={dash01.url} alt="Payments" className="h-[34px] w-auto object-contain object-left ml-2" />,
-                    <img key="d2" src={dash02.url} alt="Access sessions" className="h-[34px] w-auto object-contain object-left ml-2" />,
-                    <div key="tools" className="flex items-center gap-3 h-9 px-2 text-neutral-300 text-sm">
-                      <span className="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="m14.7 6.3 3 3"/><path d="M3 21v-3l11-11 3 3L6 21z"/></svg>
-                      </span>
-                      Tools
-                    </div>,
-                    <div key="cards" className="flex items-center gap-3 h-[46px] px-1 rounded-lg bg-white/[0.08] outline outline-1 outline-white/5">
-                      <span className="w-9 h-9 ml-1 rounded-lg bg-blue-500 flex items-center justify-center">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
-                      </span>
-                      <span className="text-sm text-neutral-100">Cards</span>
-                    </div>,
-                    <div key="add" className="flex items-center gap-3 h-9 px-2 text-neutral-300 text-sm">
-                      <span className="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
-                      </span>
-                      Add more
-                    </div>,
-                  ].map((node, i) => (
+                    { label: "Overview", Icon: Activity, active: false },
+                    { label: "Robots", Icon: Bot, active: false },
+                    { label: "Actions", Icon: Zap, active: true },
+                    { label: "Earnings", Icon: CreditCard, active: false },
+                    { label: "Proof-of-Action", Icon: ShieldCheck, active: false },
+                  ].map((item, i) => (
                     <motion.div
-                      key={i}
-                      initial={{ opacity: 0, y: 20 }}
-                      animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-                      transition={{ duration: 0.72, delay: 0.12 + i * 0.2, ease: "easeOut" }}
+                      key={item.label}
+                      initial={{ opacity: 0, y: 14 }}
+                      animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }}
+                      transition={{ duration: 0.4, delay: 0.12 + i * 0.08, ease: "easeOut" }}
+                      className={
+                        "flex items-center gap-3 h-9 px-3 rounded-lg text-sm " +
+                        (item.active
+                          ? "bg-white/[0.08] text-neutral-100 outline outline-1 outline-white/10"
+                          : "text-neutral-400 hover:text-neutral-100")
+                      }
                     >
-                      {node}
+                      <item.Icon className={"w-4 h-4 " + (item.active ? "text-blue-300" : "")} />
+                      <span>{item.label}</span>
+                      {item.label === "Actions" && (
+                        <span className="ml-auto text-[10px] font-mono text-blue-300">live</span>
+                      )}
                     </motion.div>
                   ))}
+                </nav>
+                <div className="mt-auto p-3 border-t border-white/10">
+                  <div className="flex items-center gap-2 text-xs text-neutral-400">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                    Solana mainnet · 412ms
+                  </div>
                 </div>
               </aside>
 
-              {/* Right grid */}
-              <div className="flex-1 p-5 flex flex-wrap gap-x-4 gap-y-5 content-start">
-                {/* Card 1 - Beige */}
+              {/* Right grid — RELAYR metrics */}
+              <div className="flex-1 p-5 flex flex-wrap gap-x-4 gap-y-4 content-start">
+                {/* Card 1 — Earnings */}
                 <motion.div
                   className="w-96 h-60 relative bg-[#D0C9B9] rounded-2xl overflow-hidden p-5 flex flex-col text-[#131113]"
                   initial={{ opacity: 0, y: 20 }}
@@ -254,19 +257,21 @@ function Index() {
                 >
                   <div className="flex justify-between relative z-10">
                     <div className="flex flex-col">
-                      <WordsReveal as="span" className="text-xs opacity-40 -ml-[20px] block" text="Per-action billing" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
-                      <WordsReveal as="span" className="text-2xl font-medium mt-1 block" text="17 Actions" delay={0.75} step={0.048} duration={0.3} active={heroReady} />
+                      <WordsReveal as="span" className="text-xs opacity-50 block" text="Earnings · 24h" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
+                      <span className="text-2xl font-medium mt-1 block">
+                        $<CountUpInView end={4821} duration={1200} delay={780} active={heroReady} />
+                      </span>
                     </div>
                     <div className="flex flex-col items-end">
-                      <WordsReveal as="span" className="text-xs opacity-40 block" text="Status" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
+                      <WordsReveal as="span" className="text-xs opacity-50 block" text="Take rate" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
                       <span className="text-2xl font-medium mt-1">
-                        <CountUpInView end={93} duration={1200} delay={780} active={heroReady} />%
+                        <CountUpInView end={88} duration={1200} delay={780} active={heroReady} />%
                       </span>
                     </div>
                   </div>
-                  <div className="flex justify-between w-full mt-3 relative z-10">
-                    <WordsReveal as="span" className="text-xs text-stone-950" text="Pr" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
-                    <WordsReveal as="span" className="text-xs opacity-40" text="Sec" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
+                  <div className="flex justify-between w-full mt-3 relative z-10 text-xs">
+                    <WordsReveal as="span" className="text-stone-950" text="Operator" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
+                    <WordsReveal as="span" className="opacity-50" text="Settled in USDC" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
                   </div>
                   <motion.div
                     className="absolute inset-0 z-0 pointer-events-none"
@@ -278,21 +283,19 @@ function Index() {
                   </motion.div>
                 </motion.div>
 
-
-                {/* Card 2 - Pink */}
+                {/* Card 2 — Actions counter */}
                 <motion.div
-                  className="w-36 h-60 relative rounded-2xl overflow-hidden flex flex-col justify-center items-center"
+                  className="w-36 h-60 relative rounded-2xl overflow-hidden flex flex-col justify-center items-center bg-gradient-to-br from-blue-500 to-blue-700 text-white"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.24, ease: "easeOut" }}
                 >
-                  <img src={dashCard3Pink.url} alt="" className="absolute inset-0 w-full h-full object-cover z-0" />
                   <div className="relative z-10 flex flex-col items-center">
-                    <span className="text-3xl font-medium text-neutral-900">
-                      <CountUpInView end={8000} duration={1200} delay={360} active={heroReady} />
+                    <span className="text-3xl font-medium">
+                      <CountUpInView end={8412} duration={1200} delay={360} active={heroReady} />
                     </span>
                     <motion.span
-                      className="text-sm text-neutral-900/60 mt-1"
+                      className="text-xs text-white/70 mt-1"
                       initial={{ opacity: 0, y: 10 }}
                       animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
                       transition={{ duration: 0.3, delay: 0.42, ease: "easeOut" }}
@@ -300,36 +303,97 @@ function Index() {
                       Paid actions
                     </motion.span>
                   </div>
+                  <Activity className="absolute bottom-3 right-3 w-4 h-4 text-white/40" />
                 </motion.div>
 
-                {/* Card 3 - Custom AI */}
+                {/* Card 3 — Robots online */}
                 <motion.div
-                  className="w-72 h-60 rounded-2xl overflow-hidden"
+                  className="w-72 h-60 rounded-2xl overflow-hidden bg-black/40 border border-white/10 p-5 flex flex-col"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.3, ease: "easeOut" }}
                 >
-                  <img src={dashCard3.url} alt="" className="w-full h-full object-cover" />
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs text-neutral-400">Robots online</span>
+                    <Bot className="w-4 h-4 text-blue-300" />
+                  </div>
+                  <span className="text-3xl font-medium text-neutral-100 mt-2">
+                    <CountUpInView end={24} duration={1200} delay={420} active={heroReady} /> / 27
+                  </span>
+                  <div className="mt-4 space-y-2 text-xs text-neutral-300">
+                    {[
+                      { id: "rb_01·arm", st: "active", c: "bg-emerald-400" },
+                      { id: "rb_02·rover", st: "active", c: "bg-emerald-400" },
+                      { id: "rb_03·drone", st: "queued", c: "bg-amber-400" },
+                    ].map((r) => (
+                      <div key={r.id} className="flex items-center justify-between">
+                        <span className="font-mono opacity-80">{r.id}</span>
+                        <span className="flex items-center gap-1.5">
+                          <span className={"w-1.5 h-1.5 rounded-full " + r.c} />
+                          {r.st}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
                 </motion.div>
 
-                {/* Card 4 - Its Magic */}
+                {/* Card 4 — Proof anchor */}
                 <motion.div
-                  className="w-72 h-60 rounded-2xl overflow-hidden -mt-[56px]"
+                  className="w-72 h-60 rounded-2xl overflow-hidden -mt-[56px] bg-black/40 border border-white/10 p-5 flex flex-col"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.36, ease: "easeOut" }}
                 >
-                  <img src={dashCard4.url} alt="" className="w-full h-full object-contain object-center" />
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs text-neutral-400">Latest proof</span>
+                    <ShieldCheck className="w-4 h-4 text-emerald-300" />
+                  </div>
+                  <span className="font-mono text-[11px] text-neutral-300 mt-3 break-all leading-relaxed">
+                    5Jt9k…s2v · slot 284_119_802
+                  </span>
+                  <div className="mt-auto flex items-center gap-2 text-[11px] text-emerald-300">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                    Anchored on Solana · 0.4s ago
+                  </div>
                 </motion.div>
 
-                {/* Card 5 - AI Created */}
+                {/* Card 5 — Fee split */}
                 <motion.div
-                  className="w-[555px] h-60 rounded-2xl overflow-hidden -mt-[56px]"
+                  className="w-[555px] h-60 rounded-2xl overflow-hidden -mt-[56px] bg-black/40 border border-white/10 p-5 flex flex-col"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.42, ease: "easeOut" }}
                 >
-                  <img src={dashCard5.url} alt="" className="w-full h-full object-contain object-center" />
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs text-neutral-400">Fee split · per action</span>
+                    <CreditCard className="w-4 h-4 text-blue-300" />
+                  </div>
+                  <div className="mt-3 flex h-2.5 rounded-full overflow-hidden bg-white/5">
+                    <motion.div initial={{ width: 0 }} animate={heroReady ? { width: "88%" } : { width: 0 }} transition={{ duration: 1, delay: 0.5 }} className="bg-blue-500" />
+                    <motion.div initial={{ width: 0 }} animate={heroReady ? { width: "5%" } : { width: 0 }} transition={{ duration: 1, delay: 0.6 }} className="bg-emerald-400" />
+                    <motion.div initial={{ width: 0 }} animate={heroReady ? { width: "4%" } : { width: 0 }} transition={{ duration: 1, delay: 0.7 }} className="bg-lime-300" />
+                    <motion.div initial={{ width: 0 }} animate={heroReady ? { width: "3%" } : { width: 0 }} transition={{ duration: 1, delay: 0.8 }} className="bg-cyan-300" />
+                  </div>
+                  <div className="mt-4 grid grid-cols-4 gap-3 text-[11px]">
+                    {[
+                      { label: "Operator", v: "88%", c: "bg-blue-500" },
+                      { label: "Stakers", v: "5%", c: "bg-emerald-400" },
+                      { label: "Treasury", v: "4%", c: "bg-lime-300" },
+                      { label: "Network", v: "3%", c: "bg-cyan-300" },
+                    ].map((s) => (
+                      <div key={s.label} className="flex flex-col gap-1">
+                        <span className="flex items-center gap-1.5 text-neutral-400">
+                          <span className={"w-1.5 h-1.5 rounded-full " + s.c} />
+                          {s.label}
+                        </span>
+                        <span className="text-neutral-100 font-medium">{s.v}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-auto flex items-center justify-between text-[11px] text-neutral-400">
+                    <span>Settled instantly · Solana Pay</span>
+                    <span className="font-mono">~$0.0004 gas</span>
+                  </div>
                 </motion.div>
 
               </div>
@@ -567,14 +631,29 @@ relayr.defineAction('draw', {
             transition={{ staggerChildren: 0.15, delayChildren: 0.1 }}
           >
             {[
-              <span key="t" className="text-3xl font-medium text-stone-950">Built on</span>,
+              <span key="t" className="text-3xl font-medium text-stone-950">Tech stack</span>,
               <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
                 <div className="w-16 h-full bg-stone-950 rounded-full" />
               </div>,
-              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-8 items-center">
+              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-6 items-center flex-wrap justify-center">
                 <span className="flex items-center gap-2 text-stone-950">
                   <SolanaMark className="h-6 w-6" />
                   <span className="text-base font-semibold tracking-tight">Solana</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <CreditCard className="h-5 w-5" />
+                  <span className="text-base font-semibold tracking-tight">Solana Pay</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <ShieldCheck className="h-5 w-5" />
+                  <span className="text-base font-semibold tracking-tight">Anchor</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <Zap className="h-5 w-5" />
+                  <span className="text-base font-semibold tracking-tight">Helius</span>
                 </span>
                 <span className="w-px h-6 bg-stone-400/50" />
                 <span className="flex items-center gap-2 text-stone-950">
