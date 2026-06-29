@@ -1271,8 +1271,8 @@ function FeatureCards() {
         className="relative h-[520px] rounded-3xl overflow-hidden bg-neutral-950 flex flex-col items-center text-center pt-12 px-6"
         style={{ backgroundImage: "radial-gradient(ellipse at 31% -7%, rgba(255,255,255,0.05), transparent)" }}
       >
-        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="A drop-in SDK for paid robot actions" delay={0.2} />
-        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[320px]" text="Wrap your robot's commands in the RELAYR handler — payments, access sessions, proof and rewards are handled for you." delay={0.5} step={0.04} duration={0.6} />
+        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="Missing: per-action micro-payments" delay={0.2} />
+        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[320px]" text="Card processors aren't built for 50-cent robot commands. Fees and friction kill the unit economics before you ship." delay={0.5} step={0.04} duration={0.6} />
         <motion.div
           className="absolute bottom-0 left-5 right-5 bg-white/5 border border-white/5 rounded-t-2xl p-3 pt-[30px] flex flex-col gap-1"
           initial="hidden"
