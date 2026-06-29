@@ -536,7 +536,7 @@ relayr.defineAction('draw', {
 
       {/* Plans and Pricing section */}
       <section className="bg-black p-5">
-        <div className="rounded-3xl px-8 py-12 sm:px-20 sm:py-20 max-w-7xl mx-auto" style={{ backgroundColor: "#D8D0BC" }}>
+        <div className="rounded-3xl px-8 py-12 sm:px-20 sm:py-20 max-w-7xl mx-auto bg-blue-500">
           <WordsReveal
             as="h2"
             className="text-5xl lg:text-6xl text-stone-950 text-center mb-20 block"
@@ -721,10 +721,10 @@ relayr.defineAction('draw', {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
               className="rounded-3xl p-10"
-              style={{ backgroundColor: "#D0C9B9" }}
+              className="rounded-3xl p-10 bg-blue-500"
             >
-              <span className="text-sm uppercase tracking-wider text-stone-700">RELAYR SDK — the launchable way</span>
-              <ul className="mt-8 flex flex-col gap-5 text-xl text-stone-950">
+              <span className="text-sm uppercase tracking-wider text-white/70">RELAYR SDK — the launchable way</span>
+              <ul className="mt-8 flex flex-col gap-5 text-xl text-white">
                 <li>Live the moment one operator integrates</li>
                 <li>Operator brings their own robot and users</li>
                 <li>Revenue on the first operator's first paid action</li>
@@ -902,7 +902,7 @@ relayr.defineAction('draw', {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-3">
             {[
-              { pct: 88, label: "Operator", bg: "#D0C9B9", fg: "text-stone-950" },
+              { pct: 88, label: "Operator", bg: "#3B82F6", fg: "text-white" },
               { pct: 5, label: "RLY Stakers", bg: "#131113", fg: "text-neutral-100" },
               { pct: 4, label: "Treasury", bg: "#131113", fg: "text-neutral-100" },
               { pct: 3, label: "Burn", bg: "#81FFBD", fg: "text-stone-950" },
