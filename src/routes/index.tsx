@@ -727,7 +727,7 @@ relayr.defineAction('draw', {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ staggerChildren: 0.12, delayChildren: 1.5 }}
             >
-              {["Twitter/X", "LinkedIn", "Instagram"].map((l) => (
+              {["Documentation", "Reference Adapters", "GitHub", "API Status", "Privacy", "Terms"].map((l) => (
                 <motion.a
                   key={l}
                   className="text-base font-medium text-neutral-100 cursor-pointer hover:opacity-70 transition-opacity"
