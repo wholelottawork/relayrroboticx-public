@@ -1,7 +1,7 @@
 import type * as React from "react";
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useTransform, animate, useInView as useInViewFM } from "framer-motion";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 const MEDIA = "https://qclay.design/lovable/codeba/";
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
 const BARS = "https://qclay.design/lovable/codeba/bars/";
@@ -86,9 +86,9 @@ function Index() {
           ))}
         </nav>
         <div className="ml-auto hidden md:block anim-pop" style={{ animationDelay: "900ms" }}>
-          <button className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
-            Get the SDK
-          </button>
+          <Link to="/dashboard" className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
+            Dashboard
+          </Link>
         </div>
         {/* Mobile burger */}
         <button
@@ -128,9 +128,9 @@ function Index() {
               </a>
             ))}
           </nav>
-          <button className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium">
-            Get the SDK
-          </button>
+          <Link to="/dashboard" onClick={() => setMenuOpen(false)} className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium text-center">
+            Dashboard
+          </Link>
         </div>
       )}
 
@@ -383,9 +383,9 @@ function Index() {
               <button className="bg-white text-black px-7 py-4 rounded-xl font-medium hover:bg-neutral-200 transition-colors">
                 Read the docs
               </button>
-              <button className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
-                Get the SDK
-              </button>
+              <Link to="/dashboard" className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
+                Open Dashboard
+              </Link>
             </motion.div>
           </div>
 
@@ -532,7 +532,7 @@ relayr.defineAction('draw', {
                 { label: "Proof-of-action on Solana" },
                 { label: "RLY token rewards", dim: true },
               ]}
-              cta="Get the SDK"
+              cta="Open Dashboard"
               ctaClass="bg-neutral-900 text-white"
             />
             {/* Right plan */}
@@ -1114,13 +1114,11 @@ function PricingPlan({
           </motion.div>
         ))}
       </div>
-      <motion.button
-        className={`w-full py-4 rounded-xl font-medium mt-10 ${ctaClass}`}
-        variants={item}
-        transition={{ duration: 0.55, ease: "easeOut" }}
-      >
-        {cta}
-      </motion.button>
+      <motion.div variants={item} transition={{ duration: 0.55, ease: "easeOut" }} className="mt-10">
+        <Link to="/dashboard" className={`block w-full py-4 rounded-xl font-medium text-center ${ctaClass}`}>
+          {cta}
+        </Link>
+      </motion.div>
     </motion.div>
   );
 }
