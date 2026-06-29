@@ -1148,20 +1148,20 @@ function PricingPlan({
       transition={{ staggerChildren: 0.12, delayChildren: 0.2 }}
     >
       <motion.div className="flex items-baseline gap-3" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
-        <span className="text-4xl font-medium text-stone-950">{price}</span>
-        <span className="text-2xl text-stone-950/50">{period}</span>
+        <span className="text-4xl font-medium text-white">{price}</span>
+        <span className="text-2xl text-white/50">{period}</span>
       </motion.div>
-      <motion.p className="text-2xl text-stone-950 mt-6" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
+      <motion.p className="text-2xl text-white mt-6" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
         {description}
       </motion.p>
-      <motion.div className="border-t border-black/10 my-8" variants={item} transition={{ duration: 0.5, ease: "easeOut" }} />
+      <motion.div className="border-t border-white/10 my-8" variants={item} transition={{ duration: 0.5, ease: "easeOut" }} />
       <div className="flex flex-col gap-6">
         {features.map((f) => (
           <motion.div key={f.label} className="flex items-center gap-5" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
             <div className={`size-6 bg-stone-950 rounded-full flex justify-center items-center shrink-0 ${f.dim ? "opacity-20" : ""}`}>
               <img src={checkMarkUrl} alt="" width={20} height={20} />
             </div>
-            <span className="text-lg text-stone-950">{f.label}</span>
+            <span className="text-lg text-white">{f.label}</span>
           </motion.div>
         ))}
       </div>
