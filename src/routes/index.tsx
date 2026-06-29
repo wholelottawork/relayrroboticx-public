@@ -1775,20 +1775,20 @@ function FeatureCards() {
                   visible: { y: 0, transition: { duration: 0.4, ease: "easeOut" } },
                 }}
               >
-                <div className="w-full h-1.5 bg-black shrink-0 z-20" />
+                <div className="w-full h-1.5 bg-white shrink-0 z-20" />
                 <div className="relative w-full flex-1 overflow-hidden">
                   <motion.div
                     className="absolute inset-0 w-full z-0"
                     style={{
                       backgroundImage:
-                        "repeating-linear-gradient(-45deg, rgba(0,0,0,0.06) 0, rgba(0,0,0,0.06) 8px, rgba(0,0,0,0.12) 8px, rgba(0,0,0,0.12) 16px)",
+                        "repeating-linear-gradient(-45deg, rgba(255,255,255,0.15) 0, rgba(255,255,255,0.15) 8px, rgba(255,255,255,0.30) 8px, rgba(255,255,255,0.30) 16px)",
                       backgroundSize: "22.63px 22.63px",
                     }}
                     animate={{ backgroundPosition: ["0px 0px", "22.63px 0px"] }}
                     transition={{ repeat: Infinity, ease: "linear", duration: 1.5 }}
                   />
                   <motion.div
-                    className="absolute inset-0 bg-black z-10"
+                    className="absolute inset-0 bg-blue-500 z-10"
                     variants={{
                       hidden: { y: "0%" },
                       visible: { y: "-100%", transition: { duration: 0.4, delay: 0.4, ease: "easeOut" } },
