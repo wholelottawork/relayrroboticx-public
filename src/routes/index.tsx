@@ -1702,8 +1702,9 @@ function FeatureCards() {
       {/* Card 2 */}
       <motion.div
         {...cardAnim(0.3)}
-        className="relative h-[520px] rounded-3xl overflow-hidden bg-neutral-900 flex flex-col items-center text-center pt-12 px-6"
+        className="relative min-h-[520px] sm:h-[520px] rounded-3xl overflow-hidden bg-neutral-900 flex flex-col items-center text-center pt-12 px-6 pb-6 sm:pb-0"
       >
+
         <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="Missing: engagement & rewards" delay={0.4} />
         <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[340px]" text="Operators have no easy way to retain users. Without loyalty loops, the second visit never happens." delay={0.7} step={0.04} duration={0.6} />
         <motion.div
