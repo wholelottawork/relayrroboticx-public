@@ -963,7 +963,7 @@ function StatsSection() {
           >
             <img src={blueArrowUrl} alt="" width={28} height={28} />
             <span className="absolute top-[22px] left-[18px] whitespace-nowrap bg-blue-500 text-white text-xs font-medium px-2 py-1 rounded-tr-md rounded-bl-md rounded-br-md">
-              Operator
+              Modules
             </span>
           </motion.div>
 
