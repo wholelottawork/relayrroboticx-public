@@ -578,7 +578,7 @@ relayr.defineAction('draw', {
 
           {/* Partners footer */}
           <motion.div
-            className="mt-24 border-t border-black/10 pt-12 flex flex-wrap justify-center items-center gap-10"
+            className="mt-24 border-t border-white/10 pt-12 flex flex-wrap justify-center items-center gap-10"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-80px" }}
