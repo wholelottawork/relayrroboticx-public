@@ -211,9 +211,10 @@ function Index() {
               <img src={searchUrl} alt="" width={20} height={20} className="absolute left-4 top-1/2 -translate-y-1/2 z-20 anim-pop" style={{ animationDelay: "1500ms" }} />
             </div>
             <div
-              className="w-full max-w-[1124px] h-[465px] mx-auto bg-black rounded-[20px] outline outline-[1.4px] outline-neutral-100/10 flex overflow-hidden relative z-10 anim-rise"
+              className="hidden md:flex w-full max-w-[1124px] h-[465px] mx-auto bg-black rounded-[20px] outline outline-[1.4px] outline-neutral-100/10 overflow-hidden relative z-10 anim-rise"
               style={{ animationDelay: "2100ms" }}
             >
+
               {/* Left sidebar */}
               <aside className="w-56 shrink-0 h-full relative bg-black">
                 <motion.div
