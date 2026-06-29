@@ -632,39 +632,12 @@ relayr.defineAction('draw', {
               </div>
             </motion.div>
 
-            {/* Right column - Announcement */}
-            <div className="w-full lg:w-[65%] flex flex-col relative pb-20">
-              <div className="flex justify-between items-center mb-6">
-                <WordsReveal as="h3" className="text-4xl text-neutral-100 block" text="Phase 1 — SDK + first operators" step={0.1} duration={0.6} />
-                <img src={whiteArrowUpRightUrl} alt="" width={28} height={28} />
-              </div>
-              <WordsReveal
-                as="p"
-                className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8 mb-6 block"
-                text="Weeks 1–5: RELAYR SDK live, first 5–10 operators integrated, fee-on-volume active, first revenue on the first paid action."
-                step={0.03}
-                delay={0.2}
-                duration={0.5}
-              />
-              <WordsReveal
-                as="p"
-                className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8 mb-6 block"
-                text="Phase 2 (weeks 6–10): self-serve onboarding, reference adapters, the RLY reward module, and operator dashboards. Phase 3 (weeks 11–16): operator directory, validator dispute layer, supplier support."
-                step={0.03}
-                delay={0.4}
-                duration={0.5}
-              />
-              <WordsReveal
-                as="p"
-                className="text-xl lg:text-2xl text-neutral-100 opacity-40 leading-8 block"
-                text="Phase 4 (weeks 17–22): RLY staking, network fee-share, trust badges, fee discounts. Phase 5 (weeks 23–30): x402 machine-to-machine payments, agents hiring robots, global operators, privacy module."
-                step={0.025}
-                delay={0.6}
-                duration={0.5}
-              />
-              <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-black to-transparent pointer-events-none" />
+            {/* Right column - Cycling phases */}
+            <div className="w-full lg:w-[65%] flex flex-col relative">
+              <RoadmapCycle />
             </div>
           </div>
+
 
         </div>
       </section>
@@ -1748,3 +1721,107 @@ function FeatureCards() {
 }
 
 // Force clean production rebuild trigger
+
+const ROADMAP_PHASES = [
+  {
+    phase: "Phase 1",
+    timeline: "Weeks 1–5",
+    title: "SDK + first operators",
+    body: "RELAYR SDK live, first 5–10 operators integrated, fee-on-volume active, first revenue on the first paid action.",
+  },
+  {
+    phase: "Phase 2",
+    timeline: "Weeks 6–10",
+    title: "Self-serve + rewards",
+    body: "Self-serve onboarding, reference adapters, the RLY reward module, and operator dashboards.",
+  },
+  {
+    phase: "Phase 3",
+    timeline: "Weeks 11–16",
+    title: "Network + discovery",
+    body: "Operator directory and app for users, validator dispute layer, supplier support.",
+  },
+  {
+    phase: "Phase 4",
+    timeline: "Weeks 17–22",
+    title: "Token + staking",
+    body: "RLY staking, network fee-share, trust badges, fee discounts.",
+  },
+  {
+    phase: "Phase 5",
+    timeline: "Weeks 23–30",
+    title: "Scale + machine economy",
+    body: "x402 machine-to-machine payments, agents hiring robots, global operators, privacy module.",
+  },
+];
+
+function RoadmapCycle() {
+  const [active, setActive] = useState(0);
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInViewFM(ref, { once: false, margin: "-120px" });
+
+  useEffect(() => {
+    if (!inView) return;
+    const id = setInterval(() => {
+      setActive((i) => (i + 1) % ROADMAP_PHASES.length);
+    }, 4200);
+    return () => clearInterval(id);
+  }, [inView]);
+
+  const current = ROADMAP_PHASES[active];
+
+  return (
+    <div ref={ref} className="flex flex-col gap-8">
+      <div className="flex items-center gap-3">
+        {ROADMAP_PHASES.map((p, i) => (
+          <button
+            key={p.phase}
+            onClick={() => setActive(i)}
+            className="group flex items-center gap-2"
+            aria-label={`Show ${p.phase}`}
+          >
+            <span
+              className={`text-xs font-mono transition-colors ${
+                i === active ? "text-neutral-100" : "text-neutral-500 group-hover:text-neutral-300"
+              }`}
+            >
+              0{i + 1}
+            </span>
+            <span className="relative block h-[2px] w-12 bg-white/10 overflow-hidden rounded-full">
+              <motion.span
+                className="absolute inset-y-0 left-0 bg-white"
+                initial={{ width: "0%" }}
+                animate={{ width: i === active ? "100%" : i < active ? "100%" : "0%" }}
+                transition={{ duration: i === active ? 4.2 : 0.3, ease: "linear" }}
+              />
+            </span>
+          </button>
+        ))}
+      </div>
+
+      <div className="relative min-h-[280px]">
+        <motion.div
+          key={active}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -20 }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+        >
+          <div className="flex items-center justify-between mb-4">
+            <div className="flex items-baseline gap-4">
+              <span className="text-sm uppercase tracking-wider text-neutral-500">{current.timeline}</span>
+            </div>
+            <img src={whiteArrowUpRightUrl} alt="" width={28} height={28} />
+          </div>
+          <h3 className="text-4xl lg:text-5xl text-neutral-100 leading-tight mb-6">
+            {current.phase} — {current.title}
+          </h3>
+          <p className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8">
+            {current.body}
+          </p>
+        </motion.div>
+      </div>
+    </div>
+  );
+}
+
