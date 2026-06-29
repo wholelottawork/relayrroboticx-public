@@ -1305,8 +1305,8 @@ function FeatureCards() {
         {...cardAnim(0.3)}
         className="relative h-[520px] rounded-3xl overflow-hidden bg-neutral-900 flex flex-col items-center text-center pt-12 px-6"
       >
-        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="Live access sessions, built in" delay={0.4} />
-        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[340px]" text="Low-latency video and control for any robot — your users watch and operate without you building streaming infrastructure." delay={0.7} step={0.04} duration={0.6} />
+        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="Missing: engagement & rewards" delay={0.4} />
+        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[340px]" text="Operators have no easy way to retain users. Without loyalty loops, the second visit never happens." delay={0.7} step={0.04} duration={0.6} />
         <motion.div
           className="mt-4 flex justify-center gap-2"
           initial="hidden"
@@ -1314,7 +1314,7 @@ function FeatureCards() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ staggerChildren: 0.12, delayChildren: 1.0 }}
         >
-          {["WebRTC", "Sub-second", "Recorded"].map((t) => (
+          {["No retention", "No rewards", "Churn"].map((t) => (
             <motion.span
               key={t}
               variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0 } }}
