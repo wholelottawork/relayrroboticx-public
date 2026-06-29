@@ -42,8 +42,8 @@ const barUrls: string[] = [0, 1, 2, 3, 4, 5].map((i) => `${BARS}bar${i}.svg`);
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "E-Endless — The easiest way to build your design products" },
-      { name: "description", content: "AI-powered content and design creator for content and marketing teams." },
+      { title: "RELAYR — The Payments & Access Layer for Robots" },
+      { name: "description", content: "Stripe for Robots — drop-in SDK for per-action billing, live access sessions, token rewards, and instant settlement on Solana." },
     ],
   }),
   component: Index,
@@ -51,9 +51,9 @@ export const Route = createFileRoute("/")({
 
 const navItems = [
   { label: "Product", active: true },
-  { label: "Our story", active: false },
-  { label: "Pricing", active: false },
-  { label: "Career", active: false },
+  { label: "How it works", active: false },
+  { label: "Tokenomics", active: false },
+  { label: "Roadmap", active: false },
 ];
 
 function Index() {
@@ -87,7 +87,7 @@ function Index() {
         </nav>
         <div className="ml-auto hidden md:block anim-pop" style={{ animationDelay: "900ms" }}>
           <button className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
-            Join beta
+            Get the SDK
           </button>
         </div>
         {/* Mobile burger */}
@@ -129,7 +129,7 @@ function Index() {
             ))}
           </nav>
           <button className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium">
-            Join beta
+            Get the SDK
           </button>
         </div>
       )}
@@ -171,15 +171,15 @@ function Index() {
             />
             <div className="absolute inset-0 bg-black/80 z-0" />
             <h1 className="relative z-10 text-[34px] leading-[38px] sm:text-7xl sm:leading-[72px] font-medium text-neutral-100 max-w-5xl tracking-tight mb-[24px] sm:mb-[32px] word-stagger">
-              <StaggeredWords text="The easiest way to build your design products." baseDelay={300} step={54} />
+              <StaggeredWords text="The payments and access layer for robots." baseDelay={300} step={54} />
             </h1>
             <p className="relative z-10 text-base sm:text-2xl opacity-60 text-neutral-100 w-[634px] max-w-full leading-snug mb-[24px] sm:mb-[30px] word-stagger">
-              <StaggeredWords text="E-Endless designer — the AI-powered content and design creator for content and marketing teams." baseDelay={900} step={33} />
+              <StaggeredWords text="RELAYR — Stripe for Robots. Drop-in SDK for per-action billing, live access sessions, and instant settlement on Solana." baseDelay={900} step={33} />
             </p>
             <div className="relative z-10 w-[572px] max-w-full h-12 mb-[25px]">
               <div className="absolute inset-0 bg-neutral-900 outline outline-[1.30px] outline-white/10 rounded-xl flex items-center px-4 gap-3 anim-reveal-right" style={{ animationDelay: "1620ms", clipPath: "inset(0 100% 0 0)" }}>
                 <div className="w-5 shrink-0" />
-                <TypingPlaceholderInput placeholder="Write your prompt/" startDelay={2040} speed={70} />
+                <TypingPlaceholderInput placeholder="Map a robot action…" startDelay={2040} speed={70} />
                 <button className="bg-blue-500 hover:bg-blue-600 text-white text-sm font-medium rounded-lg h-8 px-4 transition-colors">
                   Generate
                 </button>
@@ -203,8 +203,8 @@ function Index() {
                 </motion.div>
                 <div className="flex flex-col gap-4 p-4 w-[calc(100%+1rem)] -ml-4 pl-8 border-t border-white/10">
                   {[
-                    <img key="d1" src={dash01.url} alt="Headlines" className="h-[34px] w-auto object-contain object-left ml-2" />,
-                    <img key="d2" src={dash02.url} alt="Images and fill" className="h-[34px] w-auto object-contain object-left ml-2" />,
+                    <img key="d1" src={dash01.url} alt="Payments" className="h-[34px] w-auto object-contain object-left ml-2" />,
+                    <img key="d2" src={dash02.url} alt="Access sessions" className="h-[34px] w-auto object-contain object-left ml-2" />,
                     <div key="tools" className="flex items-center gap-3 h-9 px-2 text-neutral-300 text-sm">
                       <span className="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="m14.7 6.3 3 3"/><path d="M3 21v-3l11-11 3 3L6 21z"/></svg>
@@ -247,8 +247,8 @@ function Index() {
                 >
                   <div className="flex justify-between relative z-10">
                     <div className="flex flex-col">
-                      <WordsReveal as="span" className="text-xs opacity-40 -ml-[20px] block" text="Design token style" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
-                      <WordsReveal as="span" className="text-2xl font-medium mt-1 block" text="17 Updated" delay={0.75} step={0.048} duration={0.3} active={heroReady} />
+                      <WordsReveal as="span" className="text-xs opacity-40 -ml-[20px] block" text="Per-action billing" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
+                      <WordsReveal as="span" className="text-2xl font-medium mt-1 block" text="17 Actions" delay={0.75} step={0.048} duration={0.3} active={heroReady} />
                     </div>
                     <div className="flex flex-col items-end">
                       <WordsReveal as="span" className="text-xs opacity-40 block" text="Status" delay={0.66} step={0.048} duration={0.3} active={heroReady} />
@@ -290,7 +290,7 @@ function Index() {
                       animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
                       transition={{ duration: 0.3, delay: 0.42, ease: "easeOut" }}
                     >
-                      Components
+                      Paid actions
                     </motion.span>
                   </div>
                 </motion.div>
@@ -361,14 +361,14 @@ function Index() {
             <WordsReveal
               as="h2"
               className="text-5xl lg:text-6xl leading-tight text-white"
-              text="Mad for designer by developers"
+              text="Made for operators by builders"
               step={0.08}
               duration={0.6}
             />
             <WordsReveal
               as="p"
               className="text-2xl opacity-60 text-neutral-100 max-w-[500px]"
-              text="Anchor provides all you need to build, embed and launch banking and payment products."
+              text="RELAYR gives operators everything to charge, stream, prove and settle robot actions on Solana — without building payments, streaming, or rewards from scratch."
               step={0.05}
               delay={0.3}
               duration={0.5}
@@ -381,10 +381,10 @@ function Index() {
               transition={{ duration: 0.6, delay: 0.8, ease: "easeOut" }}
             >
               <button className="bg-white text-black px-7 py-4 rounded-xl font-medium hover:bg-neutral-200 transition-colors">
-                How it work
+                How it works
               </button>
               <button className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
-                View code
+                View SDK
               </button>
             </motion.div>
           </div>
@@ -428,7 +428,7 @@ function Index() {
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.5, delay: 1.0, ease: "easeOut" }}
               >
-                Export code
+                Export SDK
               </motion.button>
             </div>
 
@@ -441,7 +441,7 @@ function Index() {
                   <WordsReveal
                     as="h3"
                     className="text-5xl text-white max-w-[400px] leading-tight"
-                    text="Code and design togather"
+                    text="Robots and rails together"
                     step={0.08}
                     delay={0.5}
                     duration={0.6}
@@ -460,13 +460,13 @@ function Index() {
                   className="mt-12 text-xl opacity-60 text-neutral-100 leading-relaxed whitespace-pre-wrap font-mono"
                   delay={1.2}
                   speed={18}
-                  text={`color: var(--Black-on-White, #1A1A1A);
-font-variant-numeric: lining-nums proportional-nums;
-font-family: Manrope;
-font-size: 12px;
-font-style: normal;
-font-weight: 500;
-line-height: normal;`}
+                  text={`import { Relayr } from '@relayr/sdk';
+const relayr = new Relayr({ operatorWallet, robotId });
+
+relayr.onPaidAction('draw', async (cmd, ctx) => {
+  await myRobot.draw(cmd.image);
+  return ctx.proof({ outcome: 'success', clip: ctx.cameraClip });
+});`}
                 />
               </div>
             </div>
@@ -481,24 +481,24 @@ line-height: normal;`}
         <div className="max-w-7xl mx-auto px-5 flex flex-col gap-3 lg:gap-5">
           <div className="flex flex-col lg:flex-row w-full gap-3 lg:gap-4">
             <PillReveal delay={0.3}>
-              <Pill label="Developer and Designer" icon={usersRoundUrl} bg="#D0C9B9" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Operators and Users" icon={usersRoundUrl} bg="#D0C9B9" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
             </PillReveal>
             <PillReveal delay={0.4}>
-              <Pill label="Export ({ image})" icon={imagePlusUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
+              <Pill label="Proof-of-action" icon={imagePlusUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
             </PillReveal>
             <PillReveal delay={0.5}>
-              <Pill label="Copy code" icon={copyUrl} bg="#F7C8FF" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Instant payout" icon={copyUrl} bg="#F7C8FF" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
             </PillReveal>
           </div>
           <div className="flex flex-col lg:flex-row w-full gap-3 lg:gap-4">
             <PillReveal delay={0.4}>
-              <Pill label="Engineers" icon={usersRoundUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
+              <Pill label="Validators" icon={usersRoundUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
             </PillReveal>
             <PillReveal delay={0.5}>
-              <Pill label="View source code" icon={codeXmlUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
+              <Pill label="View SDK" icon={codeXmlUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
             </PillReveal>
             <PillReveal delay={0.6}>
-              <Pill label="Punch data" icon={webhookUrl} bg="#81FFBD" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="On-chain settle" icon={webhookUrl} bg="#81FFBD" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
             </PillReveal>
           </div>
 
@@ -511,7 +511,7 @@ line-height: normal;`}
           <WordsReveal
             as="h2"
             className="text-5xl lg:text-6xl text-stone-950 text-center mb-20 block"
-            text="Plans and Pricing"
+            text="Fees, not subscriptions"
             step={0.1}
             duration={0.6}
           />
@@ -519,28 +519,30 @@ line-height: normal;`}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
             {/* Left plan */}
             <PricingPlan
-              price="$20"
-              description="Upgrade to unlock additional features for a more comprehensive and freedom designs"
+              price="Free"
+              period="forever"
+              description="Free SDK — integrate, monetize your robot, and settle on Solana from day one. No subscriptions, no card processor."
               features={[
-                { label: "Up to 5 Design System LITE" },
-                { label: "Standard components" },
-                { label: "Animated titles, captions, B-roll" },
-                { label: "AI Co-Producer™", dim: true },
+                { label: "Pay-per-action SDK" },
+                { label: "Access sessions (video + control)" },
+                { label: "Proof-of-action on Solana" },
+                { label: "RLY token rewards", dim: true },
               ]}
-              cta="Get Started"
+              cta="Get the SDK"
               ctaClass="bg-neutral-900 text-white"
             />
             {/* Right plan */}
             <PricingPlan
-              price="59"
-              description="Elevate your design game with advanced tools and exclusive features."
+              price="1%"
+              period="of action volume"
+              description="A small fee on real operator volume. Operators keep the majority of every paid action; the rest secures the network."
               features={[
-                { label: "Unlimited Design System LITE" },
-                { label: "Pro components" },
-                { label: "Animated titles, captions, B-roll" },
-                { label: "AI Co-Producer™" },
+                { label: "Network fee-share for stakers" },
+                { label: "Validator dispute rewards" },
+                { label: "Buyback + burn on protocol fees" },
+                { label: "Verified-trust operator badge" },
               ]}
-              cta="Send Message"
+              cta="Talk to us"
               ctaClass="bg-transparent text-stone-950 border border-stone-950/50"
             />
           </div>
@@ -554,7 +556,7 @@ line-height: normal;`}
             transition={{ staggerChildren: 0.15, delayChildren: 0.1 }}
           >
             {[
-              <span key="t" className="text-3xl font-medium text-stone-950">Partners</span>,
+              <span key="t" className="text-3xl font-medium text-stone-950">Built on</span>,
               <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
                 <div className="w-16 h-full bg-stone-950 rounded-full" />
               </div>,
@@ -586,14 +588,14 @@ line-height: normal;`}
               <WordsReveal
                 as="h2"
                 className="text-5xl lg:text-6xl text-neutral-100 leading-tight block"
-                text="E-Endless designer updated and news"
+                text="RELAYR updates and shipping log"
                 step={0.08}
                 duration={0.6}
               />
               <WordsReveal
                 as="p"
                 className="text-xl lg:text-2xl opacity-60 text-neutral-100 leading-8 block"
-                text="With its latest update, E-Endless pushes the boundaries of creativity even further, offering an array of new features and enhancements to elevate your design experience."
+                text="RELAYR ships fast — new SDK modules, operator integrations, and network milestones land every month as the machine economy comes online."
                 step={0.04}
                 delay={0.3}
                 duration={0.5}
@@ -607,7 +609,7 @@ line-height: normal;`}
               transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
               className="inline-flex shrink-0 bg-white text-black px-7 py-4 rounded-xl font-medium text-lg hover:bg-neutral-200 transition-colors"
             >
-              I want to learn more
+              Read the docs
             </motion.a>
           </div>
 
@@ -629,13 +631,13 @@ line-height: normal;`}
             {/* Right column - Announcement */}
             <div className="w-full lg:w-[65%] flex flex-col relative pb-20">
               <div className="flex justify-between items-center mb-6">
-                <WordsReveal as="h3" className="text-4xl text-neutral-100 block" text="Announcement" step={0.1} duration={0.6} />
+                <WordsReveal as="h3" className="text-4xl text-neutral-100 block" text="Latest release" step={0.1} duration={0.6} />
                 <img src={whiteArrowUpRightUrl} alt="" width={28} height={28} />
               </div>
               <WordsReveal
                 as="p"
                 className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8 mb-6 block"
-                text="Revolutionize your design process with our latest AI design tool feature announcement! Introducing a groundbreaking addition to our toolkit that will transform the way you create."
+                text="Phase 1 of the RELAYR SDK is live: per-action payments, low-latency access sessions, and on-chain proof-of-action settled on Solana. Operators integrate once and start earning on the first paid command."
                 step={0.03}
                 delay={0.2}
                 duration={0.5}
@@ -643,7 +645,7 @@ line-height: normal;`}
               <WordsReveal
                 as="p"
                 className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8 mb-6 block"
-                text="Packed with innovative features and enhancements, this release marks a significant milestone in revolutionizing the way you design and create."
+                text="The SDK is robot-agnostic — tele-op rovers, drawing arms, claw machines, remote labs, and 3D-print farms all wrap their commands in the same handler and get the full money-and-trust layer."
                 step={0.03}
                 delay={0.4}
                 duration={0.5}
@@ -651,7 +653,7 @@ line-height: normal;`}
               <WordsReveal
                 as="p"
                 className="text-xl lg:text-2xl text-neutral-100 opacity-40 leading-8 block"
-                text="Experience enhanced user experience, advanced AI capabilities, collaboration tools, an expanded asset library, performance improvements, customization options, integration with popular tools, enhanced security, and comprehensive tutorials and support – all in one update!"
+                text="Coming next: self-serve onboarding and reference adapters, RLY rewards and operator dashboards, an operator directory for users to discover live robots, validator staking and dispute rewards, then x402 machine-to-machine payments so agents can hire robots directly."
                 step={0.025}
                 delay={0.6}
                 duration={0.5}
@@ -674,15 +676,15 @@ line-height: normal;`}
             <div className="md:col-span-4 flex items-center gap-4">
               <motion.img
                 src={logoUrl}
-                alt="E-Endless"
+                alt="RELAYR"
                 className="size-12"
                 initial={{ scale: 0, opacity: 0 }}
                 whileInView={{ scale: 1, opacity: 1 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               />
-              <span className="text-3xl font-medium text-neutral-100" aria-label="E-Endless">
-                {"E-Endless".split("").map((ch, i) => (
+              <span className="text-3xl font-medium text-neutral-100" aria-label="RELAYR">
+                {"RELAYR".split("").map((ch, i) => (
                   <motion.span
                     key={i}
                     className="inline-block"
@@ -742,13 +744,13 @@ line-height: normal;`}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.5, delay: 2.0, ease: "easeOut" }}
               >
-                E-Endless- 2024
+                RELAYR — 2026
               </motion.p>
             </div>
             <div className="md:col-span-8">
               <p className="text-sm font-normal text-neutral-100 opacity-70 leading-5 max-w-[866px]">
                 <WordsReveal
-                  text={'Our AI design tool is committed to protecting your privacy and data security. We collect only necessary information to enhance your user experience and provide personalized services. Your data is encrypted and securely stored, accessible only to authorized personnel. We do not share your information with third parties without your consent. Rest assured, your privacy is our top priority, and we adhere to strict privacy standards and regulations. For more details on how we handle your data, please refer to our comprehensive privacy policy."'}
+                  text={'RELAYR is the payments and access layer for robots — a drop-in SDK for per-action billing, live access sessions, token rewards, and instant settlement on Solana. We sell rails to operators who already have the robot and the audience, so the first operator who integrates is the first revenue — no marketplace to fill. Operator volume settles on-chain, proof-of-action is captured for every paid command, and the RLY token layers on later for staking, rewards, and discovery as the network scales.'}
                   step={0.02}
                   delay={2.3}
                   duration={0.4}
@@ -765,12 +767,14 @@ line-height: normal;`}
 
 function PricingPlan({
   price,
+  period,
   description,
   features,
   cta,
   ctaClass,
 }: {
   price: string;
+  period: string;
   description: string;
   features: { label: string; dim?: boolean }[];
   cta: string;
@@ -790,7 +794,7 @@ function PricingPlan({
     >
       <motion.div className="flex items-baseline gap-3" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
         <span className="text-4xl font-medium text-stone-950">{price}</span>
-        <span className="text-2xl text-stone-950/50">/ Per Month</span>
+        <span className="text-2xl text-stone-950/50">{period}</span>
       </motion.div>
       <motion.p className="text-2xl text-stone-950 mt-6" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
         {description}
@@ -894,7 +898,7 @@ function StatsSection() {
             <CountNumber to={47} start={inView} />%
           </span>
           <p className="text-2xl text-neutral-100 opacity-40 max-w-[250px]">
-            of designs build with E-endless Designer
+            lower fees than card processors on micro-charges
           </p>
         </motion.div>
 
@@ -910,7 +914,7 @@ function StatsSection() {
             <CountNumber to={63} start={inView} />%
           </span>
           <p className="text-2xl text-neutral-100 opacity-40 max-w-[340px]">
-            of the top AI startups use E-Endless Designer
+            of new robotics operators want per-action billing
           </p>
         </motion.div>
 
@@ -935,7 +939,7 @@ function StatsSection() {
                 style={{ transformOrigin: "left center" }}
               />
               {/* white base text */}
-              <span className="relative font-medium text-white">build marketing</span>
+              <span className="relative font-medium text-white">earn revenue</span>
               {/* black overlay text revealed in sync with bar */}
               <motion.span
                 aria-hidden
@@ -944,7 +948,7 @@ function StatsSection() {
                 animate={inView ? { clipPath: "inset(0 0% 0 0)" } : { clipPath: "inset(0 100% 0 0)" }}
                 transition={{ duration: 0.91, delay: 1.55, ease: "linear" }}
               >
-                build marketing
+                earn revenue
               </motion.span>
             </span>{" "}
             and portfolio products
@@ -959,7 +963,7 @@ function StatsSection() {
           >
             <img src={blueArrowUrl} alt="" width={28} height={28} />
             <span className="absolute top-[22px] left-[18px] whitespace-nowrap bg-blue-500 text-white text-xs font-medium px-2 py-1 rounded-tr-md rounded-bl-md rounded-br-md">
-              Manager
+              Operator
             </span>
           </motion.div>
 
@@ -1110,13 +1114,13 @@ function SectionHeader() {
         <WordsReveal
           as="h2"
           className="text-4xl leading-tight text-neutral-100 font-normal"
-          text="Create space for tools that matters. now create designs from scratch to stunning design with code in few seconds"
+          text="Drop in the SDK once and turn your robot into a paid, on-chain product. Payments, sessions, proof and rewards — handled. You keep the robot, RELAYR runs the rails."
         />
         <div className="flex items-center gap-4">
           <button className="bg-white text-black rounded-xl px-5 py-4 text-[15px] font-medium hover:bg-neutral-200 transition-colors">
-            Join beta now
+            Get the SDK now
           </button>
-          <span className="md:hidden text-base text-neutral-500">Make things fast</span>
+          <span className="md:hidden text-base text-neutral-500">Built for robotics</span>
         </div>
       </motion.div>
       <motion.p
@@ -1126,7 +1130,7 @@ function SectionHeader() {
         transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
         className="hidden md:block text-xl text-neutral-500 text-right shrink-0"
       >
-        Make things fast
+        Built for robotics
       </motion.p>
     </div>
   );
@@ -1267,8 +1271,8 @@ function FeatureCards() {
         className="relative h-[520px] rounded-3xl overflow-hidden bg-neutral-950 flex flex-col items-center text-center pt-12 px-6"
         style={{ backgroundImage: "radial-gradient(ellipse at 31% -7%, rgba(255,255,255,0.05), transparent)" }}
       >
-        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="A assistant to create your design" delay={0.2} />
-        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[320px]" text="Insert blocks, perform powerful actions and leverage the limitless power of AI - all without leaving your keyboard" delay={0.5} step={0.04} duration={0.6} />
+        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="A drop-in SDK for paid robot actions" delay={0.2} />
+        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[320px]" text="Wrap your robot's commands in the RELAYR handler — payments, access sessions, proof and rewards are handled for you." delay={0.5} step={0.04} duration={0.6} />
         <motion.div
           className="absolute bottom-0 left-5 right-5 bg-white/5 border border-white/5 rounded-t-2xl p-3 pt-[30px] flex flex-col gap-1"
           initial="hidden"
@@ -1281,9 +1285,9 @@ function FeatureCards() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.3 }}
         >
           {[
-            { icon: typeUrl, label: "Headlines", active: true },
-            { icon: imagePlusUrl, label: "Images and fill" },
-            { icon: squareUrl, label: "Tools" },
+            { icon: typeUrl, label: "Payments", active: true },
+            { icon: imagePlusUrl, label: "Access sessions" },
+            { icon: squareUrl, label: "Proof-of-action" },
           ].map((it) => (
             <motion.div
               key={it.label}
@@ -1301,8 +1305,8 @@ function FeatureCards() {
         {...cardAnim(0.3)}
         className="relative h-[520px] rounded-3xl overflow-hidden bg-neutral-900 flex flex-col items-center text-center pt-12 px-6"
       >
-        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="AI helps to generate images free" delay={0.4} />
-        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[340px]" text="With endless, all it takes to create professional-grade images is a browser and a story to tell—no experience required." delay={0.7} step={0.04} duration={0.6} />
+        <WordsReveal as="h3" className="text-4xl text-neutral-100 leading-tight" text="Live access sessions, built in" delay={0.4} />
+        <WordsReveal as="p" className="mt-6 text-base opacity-40 text-neutral-100 max-w-[340px]" text="Low-latency video and control for any robot — your users watch and operate without you building streaming infrastructure." delay={0.7} step={0.04} duration={0.6} />
         <motion.div
           className="mt-4 flex justify-center gap-2"
           initial="hidden"
@@ -1310,7 +1314,7 @@ function FeatureCards() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ staggerChildren: 0.12, delayChildren: 1.0 }}
         >
-          {["V1.0", "v2.0", "Remaster"].map((t) => (
+          {["WebRTC", "Sub-second", "Recorded"].map((t) => (
             <motion.span
               key={t}
               variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0 } }}
@@ -1331,7 +1335,7 @@ function FeatureCards() {
         >
           <img src={womanAsset.url} alt="" className="w-full h-full object-cover object-top rounded-t-2xl" />
           <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg">
-            Regenerate
+            Take control
           </button>
         </motion.div>
       </motion.div>
@@ -1345,11 +1349,11 @@ function FeatureCards() {
       >
         <div className="flex items-start justify-between p-6 pb-0">
           <div>
-            <WordsReveal as="p" className="text-2xl opacity-40 text-neutral-900" text="Get audience" delay={0.6} step={0.08} />
+            <WordsReveal as="p" className="text-2xl opacity-40 text-neutral-900" text="Operator volume" delay={0.6} step={0.08} />
             <WordsReveal
               as="h3"
               className="mt-1 text-neutral-900 leading-tight text-[36px] font-normal [font-family:'Inter_Tight',sans-serif]"
-              text="Our search engine optimazation"
+              text="Real revenue from action one"
               delay={0.85}
               step={0.07}
             />
@@ -1405,7 +1409,7 @@ function FeatureCards() {
           <span className="text-4xl text-neutral-900 leading-none">
             <CountUp end={27000} duration={3200} active={countActive} />
           </span>
-          <span className="text-base text-neutral-900/80 leading-none pb-1">new visitors</span>
+          <span className="text-base text-neutral-900/80 leading-none pb-1">paid actions</span>
         </div>
       </motion.div>
     </div>
