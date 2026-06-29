@@ -678,9 +678,7 @@ relayr.defineAction('draw', {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.7, ease: "easeOut" }}
             >
-              <div className="rounded-3xl overflow-hidden bg-neutral-900">
-                <img src={cardAsset.url} alt="" className="w-full h-auto block" />
-              </div>
+              <SplineScene url="https://prod.spline.design/gaIU8UhKBOPeyrVU/scene.splinecode" />
             </motion.div>
 
             {/* Right column - Cycling phases */}
