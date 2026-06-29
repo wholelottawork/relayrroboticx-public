@@ -1801,31 +1801,31 @@ const ROADMAP_PHASES = [
     phase: "Phase 1",
     timeline: "Weeks 1–5",
     title: "SDK + first operators",
-    body: "RELAYR SDK live, first 5–10 operators integrated, fee-on-volume active, first revenue on the first paid action.",
+    body: "RELAYR SDK goes live with per-action billing, live access sessions, and instant settlement on Solana. We onboard the first 5–10 operator partners, integrate core wallet flows with Phantom and Solflare, and activate the fee-on-volume model. The first paid action generates real revenue within days, not months. This phase validates the core loop: robot performs action, proof is submitted, payment settles instantly, and the operator receives earnings directly to their wallet.",
   },
   {
     phase: "Phase 2",
     timeline: "Weeks 6–10",
     title: "Self-serve + rewards",
-    body: "Self-serve onboarding, reference adapters, the RLY reward module, and operator dashboards.",
+    body: "We open self-serve onboarding so any robot operator can sign up, configure their action catalog, and start earning without manual integration support. Reference adapters ship for ROS2, drone SDKs, and IoT gateways. The RLY reward module launches, letting operators offer cashback and loyalty incentives to repeat users. Operator dashboards go live with real-time earnings, dispute metrics, and audience analytics.",
   },
   {
     phase: "Phase 3",
     timeline: "Weeks 11–16",
     title: "Network + discovery",
-    body: "Operator directory and app for users, validator dispute layer, supplier support.",
+    body: "The operator directory and consumer discovery app launch, making it easy for end users to find, book, and pay for robot services nearby. A decentralized validator layer goes live to arbitrate proof-of-action disputes with cryptoeconomic security. Supplier support expands with hardware leasing partnerships and maintenance networks. Early geographic expansion begins in high-demand logistics and delivery corridors.",
   },
   {
     phase: "Phase 4",
     timeline: "Weeks 17–22",
     title: "Token + staking",
-    body: "RLY staking, network fee-share, trust badges, fee discounts.",
+    body: "RLY token staking opens, letting participants lock tokens to secure the network and earn a share of protocol fees. Trust badges and verified-operator status create a reputation layer that users can rely on when choosing services. Fee discounts for stakers drive token demand and retention. A lightweight governance framework is introduced for protocol parameter upgrades and treasury allocations.",
   },
   {
     phase: "Phase 5",
     timeline: "Weeks 23–30",
     title: "Scale + machine economy",
-    body: "x402 machine-to-machine payments, agents hiring robots, global operators, privacy module.",
+    body: "x402 machine-to-machine payments enable fully autonomous transactions between robots, agents, and services without human in the loop. AI agents can discover, hire, and pay robots on demand. The network scales globally with local operator hubs and cross-border settlement rails. A privacy module is introduced for sensitive operations in healthcare and defense. Enterprise and industrial integrations expand into manufacturing, agriculture, and infrastructure inspection.",
   },
 ];
 
