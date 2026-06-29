@@ -754,7 +754,7 @@ relayr.defineAction('draw', {
             <div className="md:col-span-8">
               <p className="text-sm font-normal text-neutral-100 opacity-70 leading-5 max-w-[866px]">
                 <WordsReveal
-                  text={'RELAYR is the payments and access layer for robots — a drop-in SDK for per-action billing, live access sessions, token rewards, and instant settlement on Solana. We sell rails to operators who already have the robot and the audience, so the first operator who integrates is the first revenue — no marketplace to fill. Operator volume settles on-chain, proof-of-action is captured for every paid command, and the RLY token layers on later for staking, rewards, and discovery as the network scales.'}
+                  text={'© 2026 RELAYR. The Payments & Access Layer for Robots. Built on Solana. Audited by OtterSec, Neodyme, and Halborn. Timelocks on every privileged program. Public by default — operators serving sensitive use cases can enable Confidential Balances private mode. RELAYR is asset-light: we own no robots, we run the rails. Operators bring the machine and the audience; we handle the money, the trust, and the settlement.'}
                   step={0.02}
                   delay={2.3}
                   duration={0.4}
