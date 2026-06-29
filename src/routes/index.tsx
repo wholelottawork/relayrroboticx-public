@@ -248,7 +248,7 @@ function Index() {
               <div className="flex-1 p-5 flex flex-wrap gap-x-4 gap-y-5 content-start">
                 {/* Card 1 - Beige */}
                 <motion.div
-                  className="w-96 h-60 relative bg-[#D0C9B9] rounded-2xl overflow-hidden p-5 flex flex-col text-[#131113]"
+                  className="w-96 h-60 relative bg-blue-500 rounded-2xl overflow-hidden p-5 flex flex-col text-white"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.18, ease: "easeOut" }}
@@ -266,7 +266,7 @@ function Index() {
                     </div>
                   </div>
                   <div className="flex justify-between w-full mt-3 relative z-10">
-                    <WordsReveal as="span" className="text-xs text-stone-950" text="Pr" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
+                    <WordsReveal as="span" className="text-xs text-white" text="Pr" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
                     <WordsReveal as="span" className="text-xs opacity-40" text="Sec" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
                   </div>
                   <motion.div
@@ -510,7 +510,7 @@ relayr.defineAction('draw', {
         <div className="max-w-7xl mx-auto px-5 flex flex-col gap-3 lg:gap-5">
           <div className="flex flex-col lg:flex-row w-full gap-3 lg:gap-4">
             <PillReveal delay={0.3}>
-              <Pill label="Pay — per-action billing" icon={copyUrl} bg="#D0C9B9" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Pay — per-action billing" icon={copyUrl} bg="#3B82F6" text="text-white" iconBg="bg-white/10" invertIcon />
             </PillReveal>
             <PillReveal delay={0.4}>
               <Pill label="Access — live video + control" icon={imagePlusUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
@@ -536,10 +536,10 @@ relayr.defineAction('draw', {
 
       {/* Plans and Pricing section */}
       <section className="bg-black p-5">
-        <div className="rounded-3xl px-8 py-12 sm:px-20 sm:py-20 max-w-7xl mx-auto" style={{ backgroundColor: "#D8D0BC" }}>
+        <div className="rounded-3xl px-8 py-12 sm:px-20 sm:py-20 max-w-7xl mx-auto bg-blue-500">
           <WordsReveal
             as="h2"
-            className="text-5xl lg:text-6xl text-stone-950 text-center mb-20 block"
+            className="text-5xl lg:text-6xl text-white text-center mb-20 block"
             text="Fees, not subscriptions"
             step={0.1}
             duration={0.6}
@@ -572,50 +572,50 @@ relayr.defineAction('draw', {
                 { label: "Verified-trust operator badge" },
               ]}
               cta="Talk to us"
-              ctaClass="bg-transparent text-stone-950 border border-stone-950/50"
+              ctaClass="bg-transparent text-white border border-white/50"
             />
           </div>
 
           {/* Partners footer */}
           <motion.div
-            className="mt-24 border-t border-black/10 pt-12 flex flex-wrap justify-center items-center gap-10"
+            className="mt-24 border-t border-white/10 pt-12 flex flex-wrap justify-center items-center gap-10"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-80px" }}
             transition={{ staggerChildren: 0.15, delayChildren: 0.1 }}
           >
             {[
-              <span key="t" className="text-3xl font-medium text-stone-950">Tech stack</span>,
-              <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
-                <div className="w-16 h-full bg-stone-950 rounded-full" />
+              <span key="t" className="text-3xl font-medium text-white">Tech stack</span>,
+              <div key="bar" className="w-64 h-3 bg-white/30 rounded-full relative overflow-hidden">
+                <div className="w-16 h-full bg-white rounded-full" />
               </div>,
-              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-6 items-center flex-wrap justify-center">
-                <span className="flex items-center gap-2 text-stone-950">
+              <div key="logos" className="px-6 py-3 bg-blue-400/60 rounded-xl flex gap-6 items-center flex-wrap justify-center">
+                <span className="flex items-center gap-2 text-white">
                   <SolanaMark className="h-6 w-6" />
                   <span className="text-base font-semibold tracking-tight">Solana</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <CreditCard className="h-5 w-5" />
                   <span className="text-base font-semibold tracking-tight">Solana Pay</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <ShieldCheck className="h-5 w-5" />
                   <span className="text-base font-semibold tracking-tight">Anchor</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <Zap className="h-5 w-5" />
                   <span className="text-base font-semibold tracking-tight">Helius</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <PhantomIcon size={22} className="rounded" />
                   <span className="text-base font-semibold tracking-tight">Phantom</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <SolflareIcon size={22} className="rounded" />
                   <span className="text-base font-semibold tracking-tight">Solflare</span>
                 </span>
@@ -720,11 +720,11 @@ relayr.defineAction('draw', {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
-              className="rounded-3xl p-10"
-              style={{ backgroundColor: "#D0C9B9" }}
+              
+              className="rounded-3xl p-10 bg-blue-500"
             >
-              <span className="text-sm uppercase tracking-wider text-stone-700">RELAYR SDK — the launchable way</span>
-              <ul className="mt-8 flex flex-col gap-5 text-xl text-stone-950">
+              <span className="text-sm uppercase tracking-wider text-white/70">RELAYR SDK — the launchable way</span>
+              <ul className="mt-8 flex flex-col gap-5 text-xl text-white">
                 <li>Live the moment one operator integrates</li>
                 <li>Operator brings their own robot and users</li>
                 <li>Revenue on the first operator's first paid action</li>
@@ -902,7 +902,7 @@ relayr.defineAction('draw', {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-3">
             {[
-              { pct: 88, label: "Operator", bg: "#D0C9B9", fg: "text-stone-950" },
+              { pct: 88, label: "Operator", bg: "#3B82F6", fg: "text-white" },
               { pct: 5, label: "RLY Stakers", bg: "#131113", fg: "text-neutral-100" },
               { pct: 4, label: "Treasury", bg: "#131113", fg: "text-neutral-100" },
               { pct: 3, label: "Burn", bg: "#81FFBD", fg: "text-stone-950" },
@@ -1148,20 +1148,20 @@ function PricingPlan({
       transition={{ staggerChildren: 0.12, delayChildren: 0.2 }}
     >
       <motion.div className="flex items-baseline gap-3" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
-        <span className="text-4xl font-medium text-stone-950">{price}</span>
-        <span className="text-2xl text-stone-950/50">{period}</span>
+        <span className="text-4xl font-medium text-white">{price}</span>
+        <span className="text-2xl text-white/50">{period}</span>
       </motion.div>
-      <motion.p className="text-2xl text-stone-950 mt-6" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
+      <motion.p className="text-2xl text-white mt-6" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
         {description}
       </motion.p>
-      <motion.div className="border-t border-black/10 my-8" variants={item} transition={{ duration: 0.5, ease: "easeOut" }} />
+      <motion.div className="border-t border-white/10 my-8" variants={item} transition={{ duration: 0.5, ease: "easeOut" }} />
       <div className="flex flex-col gap-6">
         {features.map((f) => (
           <motion.div key={f.label} className="flex items-center gap-5" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
             <div className={`size-6 bg-stone-950 rounded-full flex justify-center items-center shrink-0 ${f.dim ? "opacity-20" : ""}`}>
               <img src={checkMarkUrl} alt="" width={20} height={20} />
             </div>
-            <span className="text-lg text-stone-950">{f.label}</span>
+            <span className="text-lg text-white">{f.label}</span>
           </motion.div>
         ))}
       </div>
@@ -1722,15 +1722,14 @@ function FeatureCards() {
       <motion.div
         {...cardAnim(0.5)}
         onViewportEnter={() => setCountActive(true)}
-        className="relative h-[520px] rounded-3xl overflow-hidden"
-        style={{ backgroundColor: "#D0C9B9" }}
+        className="relative h-[520px] rounded-3xl overflow-hidden bg-blue-500"
       >
         <div className="flex items-start justify-between p-6 pb-0">
           <div>
-            <WordsReveal as="p" className="text-2xl opacity-40 text-neutral-900" text="Missing: proof & trust" delay={0.6} step={0.08} />
+            <WordsReveal as="p" className="text-2xl opacity-40 text-white" text="Missing: proof & trust" delay={0.6} step={0.08} />
             <WordsReveal
               as="h3"
-              className="mt-1 text-neutral-900 leading-tight text-[36px] font-normal [font-family:'Inter_Tight',sans-serif]"
+              className="mt-1 text-white leading-tight text-[36px] font-normal [font-family:'Inter_Tight',sans-serif]"
               text="Disputes without a receipt"
               delay={0.85}
               step={0.07}
