@@ -1714,24 +1714,15 @@ function FeatureCards() {
           ))}
         </motion.div>
         <motion.div
-          className="absolute bottom-0 w-1/2 left-1/2 h-[480px]"
+          className="absolute bottom-0 w-1/2 left-1/2 h-[240px]"
           initial={{ opacity: 0, y: 80 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.9, ease: "easeOut", delay: 0.5 }}
           style={{ x: "-50%" }}
         >
-          <div className="absolute inset-x-6 bottom-0 h-[480px] rounded-t-2xl overflow-hidden border border-white/20 bg-black/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
-            <div
-              className="w-full h-full"
-              style={{
-                maskImage: "linear-gradient(to bottom, transparent 0%, black 28%, black 100%)",
-                WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, black 28%, black 100%)",
-              }}
-              dangerouslySetInnerHTML={{
-                __html: '<hana-viewer url="https://prod.spline.design/JogQ2Y9kTPIAMszN-ezI/scene.hanacode" style="width:100%;height:100%;display:block;background:transparent;"></hana-viewer>',
-              }}
-            />
+          <div className="absolute inset-x-6 bottom-0 h-[240px] rounded-t-2xl overflow-hidden border border-white/20 bg-black/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
+            <video src={paymentKeyVideo.url} autoPlay loop muted playsInline className="w-full h-full object-cover object-center" />
           </div>
           <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg z-10">
             Disputed
