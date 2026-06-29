@@ -5,6 +5,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Bot, CreditCard, Activity, ShieldCheck, Zap } from "lucide-react";
 import { ConnectWalletButton } from "@/components/connect-wallet";
 import { PhantomIcon, SolflareIcon } from "@/components/wallet-icons";
+import paymentKeyVideo from "@/assets/payment-key.mov.asset.json";
 const MEDIA = "https://qclay.design/lovable/codeba/";
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
 const BARS = "https://qclay.design/lovable/codeba/bars/";
@@ -1707,7 +1708,7 @@ function FeatureCards() {
           transition={{ duration: 0.9, ease: "easeOut", delay: 0.5 }}
           style={{ x: "-50%" }}
         >
-          <img src={womanAsset.url} alt="" className="w-full h-full object-cover object-top rounded-t-2xl" />
+          <video src={paymentKeyVideo.url} autoPlay loop muted playsInline className="w-full h-full object-cover object-center rounded-t-2xl" />
           <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg">
             Disputed
           </button>
