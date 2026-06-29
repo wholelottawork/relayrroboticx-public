@@ -571,10 +571,21 @@ relayr.defineAction('draw', {
               <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
                 <div className="w-16 h-full bg-stone-950 rounded-full" />
               </div>,
-              <div key="logos" className="px-6 py-2 bg-stone-200/60 rounded-xl flex gap-10 items-center">
-                <img src={figmaLogoUrl} alt="Figma" className="h-8 w-auto" />
-                <img src={logo2Url} alt="Partner" className="h-8 w-auto" />
-                <img src={logo3Url} alt="Partner" className="h-8 w-auto" />
+              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-8 items-center">
+                <span className="flex items-center gap-2 text-stone-950">
+                  <SolanaMark className="h-6 w-6" />
+                  <span className="text-base font-semibold tracking-tight">Solana</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <PhantomIcon size={22} className="rounded" />
+                  <span className="text-base font-semibold tracking-tight">Phantom</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <SolflareIcon size={22} className="rounded" />
+                  <span className="text-base font-semibold tracking-tight">Solflare</span>
+                </span>
               </div>,
             ].map((child, i) => (
               <motion.div
