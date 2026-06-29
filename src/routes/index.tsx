@@ -161,7 +161,7 @@ function Index() {
       <div className="relative mt-[10px] mx-[20px] rounded-2xl overflow-hidden anim-rise" style={{ backgroundColor: "#0F0D0F", animationDelay: "0ms" }}>
         <div className="relative">
           {/* Top bar */}
-          <div className="flex items-center px-6 py-4">
+          <div className="hidden md:flex items-center px-6 py-4">
             <div className="flex-1 flex items-center">
               <img src={macDotUrl} alt="" width={60} height={12} />
             </div>
@@ -182,6 +182,7 @@ function Index() {
               </div>
             </div>
           </div>
+
 
 
           {/* Hero content */}
