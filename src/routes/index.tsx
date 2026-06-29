@@ -510,7 +510,7 @@ relayr.defineAction('draw', {
         <div className="max-w-7xl mx-auto px-5 flex flex-col gap-3 lg:gap-5">
           <div className="flex flex-col lg:flex-row w-full gap-3 lg:gap-4">
             <PillReveal delay={0.3}>
-              <Pill label="Pay — per-action billing" icon={copyUrl} bg="#D0C9B9" text="text-neutral-900" iconBg="bg-black/5" invertIcon />
+              <Pill label="Pay — per-action billing" icon={copyUrl} bg="#3B82F6" text="text-white" iconBg="bg-white/10" invertIcon />
             </PillReveal>
             <PillReveal delay={0.4}>
               <Pill label="Access — live video + control" icon={imagePlusUrl} bg="#131113" text="text-white" iconBg="bg-white/10" />
