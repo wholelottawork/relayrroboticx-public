@@ -128,9 +128,9 @@ function Index() {
               </a>
             ))}
           </nav>
-          <button className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium">
-            Get the SDK
-          </button>
+          <Link to="/dashboard" onClick={() => setMenuOpen(false)} className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium text-center">
+            Dashboard
+          </Link>
         </div>
       )}
 
