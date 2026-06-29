@@ -1722,8 +1722,7 @@ function FeatureCards() {
       <motion.div
         {...cardAnim(0.5)}
         onViewportEnter={() => setCountActive(true)}
-        className="relative h-[520px] rounded-3xl overflow-hidden"
-        className="bg-blue-500"
+        className="relative h-[520px] rounded-3xl overflow-hidden bg-blue-500"
       >
         <div className="flex items-start justify-between p-6 pb-0">
           <div>
