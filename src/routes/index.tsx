@@ -1845,7 +1845,7 @@ function RoadmapCycle() {
   const current = ROADMAP_PHASES[active];
 
   return (
-    <div ref={ref} className="flex flex-col gap-8">
+    <div ref={ref} className="flex flex-col gap-8 h-full">
       <div className="flex items-center gap-3">
         {ROADMAP_PHASES.map((p, i) => (
           <button
@@ -1873,9 +1873,10 @@ function RoadmapCycle() {
         ))}
       </div>
 
-      <div className="relative min-h-[280px]">
+      <div className="relative flex-1 flex flex-col">
         <motion.div
           key={active}
+          className="flex flex-col flex-1"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
@@ -1885,17 +1886,5 @@ function RoadmapCycle() {
             <div className="flex items-baseline gap-4">
               <span className="text-sm uppercase tracking-wider text-neutral-500">{current.timeline}</span>
             </div>
-            <img src={whiteArrowUpRightUrl} alt="" width={28} height={28} />
-          </div>
-          <h3 className="text-4xl lg:text-5xl text-neutral-100 leading-tight mb-6">
-            {current.phase} — {current.title}
-          </h3>
-          <p className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8">
-            {current.body}
-          </p>
-        </motion.div>
-      </div>
-    </div>
-  );
-}
+            <img src={whiteArrowUpRightUrl}]]]
 
