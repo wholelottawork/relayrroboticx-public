@@ -88,7 +88,8 @@ function Index() {
             </a>
           ))}
         </nav>
-        <div className="ml-auto hidden md:block anim-pop" style={{ animationDelay: "900ms" }}>
+        <div className="ml-auto hidden md:flex items-center gap-3 anim-pop" style={{ animationDelay: "900ms" }}>
+          <ConnectWalletButton />
           <Link to="/dashboard" className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
             Dashboard
           </Link>
