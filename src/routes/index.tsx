@@ -765,12 +765,14 @@ relayr.onPaidAction('draw', async (cmd, ctx) => {
 
 function PricingPlan({
   price,
+  period,
   description,
   features,
   cta,
   ctaClass,
 }: {
   price: string;
+  period: string;
   description: string;
   features: { label: string; dim?: boolean }[];
   cta: string;
@@ -790,7 +792,7 @@ function PricingPlan({
     >
       <motion.div className="flex items-baseline gap-3" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
         <span className="text-4xl font-medium text-stone-950">{price}</span>
-        <span className="text-2xl text-stone-950/50">/ flat fee</span>
+        <span className="text-2xl text-stone-950/50">{period}</span>
       </motion.div>
       <motion.p className="text-2xl text-stone-950 mt-6" variants={item} transition={{ duration: 0.55, ease: "easeOut" }}>
         {description}
