@@ -248,7 +248,7 @@ function Index() {
               <div className="flex-1 p-5 flex flex-wrap gap-x-4 gap-y-5 content-start">
                 {/* Card 1 - Beige */}
                 <motion.div
-                  className="w-96 h-60 relative bg-[#D0C9B9] rounded-2xl overflow-hidden p-5 flex flex-col text-[#131113]"
+                  className="w-96 h-60 relative bg-blue-500 rounded-2xl overflow-hidden p-5 flex flex-col text-white"
                   initial={{ opacity: 0, y: 20 }}
                   animate={heroReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.36, delay: 0.18, ease: "easeOut" }}
