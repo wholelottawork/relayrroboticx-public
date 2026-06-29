@@ -709,7 +709,7 @@ relayr.defineAction('draw', {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ staggerChildren: 0.12, delayChildren: 0.9 }}
             >
-              {["About", "Privacy policy", "Terms and conditions", "Contact us"].map((l) => (
+              {["SDK", "Operator Console", "Drop-In Widget", "Network Directory", "Staking", "Explorer"].map((l) => (
                 <motion.a
                   key={l}
                   className="text-base font-medium text-neutral-100 cursor-pointer hover:opacity-70 transition-opacity"
