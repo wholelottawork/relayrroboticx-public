@@ -1335,7 +1335,7 @@ function FeatureCards() {
         >
           <img src={womanAsset.url} alt="" className="w-full h-full object-cover object-top rounded-t-2xl" />
           <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg">
-            Take control
+            Disputed
           </button>
         </motion.div>
       </motion.div>
