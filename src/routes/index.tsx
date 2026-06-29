@@ -519,7 +519,7 @@ relayr.onPaidAction('draw', async (cmd, ctx) => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
             {/* Left plan */}
             <PricingPlan
-              price="$20"
+              price="Free"
               description="Free SDK — integrate, monetize your robot, and settle on Solana from day one. No subscriptions, no card processor."
               features={[
                 { label: "Pay-per-action SDK" },
@@ -532,7 +532,7 @@ relayr.onPaidAction('draw', async (cmd, ctx) => {
             />
             {/* Right plan */}
             <PricingPlan
-              price="59"
+              price="1%"
               description="A small fee on real operator volume. Operators keep the majority of every paid action; the rest secures the network."
               features={[
                 { label: "Network fee-share for stakers" },
