@@ -2,7 +2,7 @@ import type * as React from "react";
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useTransform, animate, useInView as useInViewFM } from "framer-motion";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Bot, CreditCard, Activity, Zap } from "lucide-react";
+import { Bot, CreditCard, Activity, ShieldCheck, Zap } from "lucide-react";
 import { ConnectWalletButton } from "@/components/connect-wallet";
 import { PhantomIcon, SolflareIcon } from "@/components/wallet-icons";
 import paymentKeyVideo from "@/assets/payment-key.mov.asset.json";
