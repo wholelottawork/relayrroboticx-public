@@ -181,7 +181,7 @@ function Index() {
                 <div className="w-5 shrink-0" />
                 <TypingPlaceholderInput placeholder="npm i @relayr/sdk" startDelay={2040} speed={70} />
                 <button className="bg-blue-500 hover:bg-blue-600 text-white text-sm font-medium rounded-lg h-8 px-4 transition-colors">
-                  Generate
+                  Start Building
                 </button>
               </div>
               <img src={searchUrl} alt="" width={20} height={20} className="absolute left-4 top-1/2 -translate-y-1/2 z-20 anim-pop" style={{ animationDelay: "1500ms" }} />
