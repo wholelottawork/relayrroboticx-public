@@ -1725,20 +1725,21 @@ function FeatureCards() {
           ))}
         </motion.div>
         <motion.div
-          className="absolute bottom-0 w-1/2 left-1/2 h-[240px]"
+          className="mt-6 w-full px-4 sm:px-0 sm:absolute sm:bottom-0 sm:w-1/2 sm:left-1/2 sm:h-[240px]"
           initial={{ opacity: 0, y: 80 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.9, ease: "easeOut", delay: 0.5 }}
-          style={{ x: "-50%" }}
+          style={{}}
         >
-          <div className="absolute inset-x-6 bottom-0 h-[240px] rounded-t-2xl overflow-hidden border border-white/20 bg-black/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
+          <div className="relative sm:absolute sm:inset-x-6 sm:bottom-0 h-[200px] sm:h-[240px] rounded-t-2xl overflow-hidden border border-white/20 bg-black/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
             <video src={paymentKeyVideo.url} autoPlay loop muted playsInline className="w-full h-full object-cover object-center" />
           </div>
-          <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg z-10">
+          <button className="absolute top-3 right-3 sm:top-10 sm:-right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg z-10">
             Disputed
           </button>
         </motion.div>
+
       </motion.div>
 
       {/* Card 3 */}
