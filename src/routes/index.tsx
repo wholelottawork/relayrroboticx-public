@@ -383,9 +383,9 @@ function Index() {
               <button className="bg-white text-black px-7 py-4 rounded-xl font-medium hover:bg-neutral-200 transition-colors">
                 Read the docs
               </button>
-              <button className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
-                Get the SDK
-              </button>
+              <Link to="/dashboard" className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
+                Open Dashboard
+              </Link>
             </motion.div>
           </div>
 
