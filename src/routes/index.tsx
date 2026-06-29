@@ -631,14 +631,29 @@ relayr.defineAction('draw', {
             transition={{ staggerChildren: 0.15, delayChildren: 0.1 }}
           >
             {[
-              <span key="t" className="text-3xl font-medium text-stone-950">Built on</span>,
+              <span key="t" className="text-3xl font-medium text-stone-950">Tech stack</span>,
               <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
                 <div className="w-16 h-full bg-stone-950 rounded-full" />
               </div>,
-              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-8 items-center">
+              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-6 items-center flex-wrap justify-center">
                 <span className="flex items-center gap-2 text-stone-950">
                   <SolanaMark className="h-6 w-6" />
                   <span className="text-base font-semibold tracking-tight">Solana</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <CreditCard className="h-5 w-5" />
+                  <span className="text-base font-semibold tracking-tight">Solana Pay</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <ShieldCheck className="h-5 w-5" />
+                  <span className="text-base font-semibold tracking-tight">Anchor</span>
+                </span>
+                <span className="w-px h-6 bg-stone-400/50" />
+                <span className="flex items-center gap-2 text-stone-950">
+                  <Zap className="h-5 w-5" />
+                  <span className="text-base font-semibold tracking-tight">Helius</span>
                 </span>
                 <span className="w-px h-6 bg-stone-400/50" />
                 <span className="flex items-center gap-2 text-stone-950">
