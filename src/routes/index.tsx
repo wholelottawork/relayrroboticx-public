@@ -171,10 +171,10 @@ function Index() {
             />
             <div className="absolute inset-0 bg-black/80 z-0" />
             <h1 className="relative z-10 text-[34px] leading-[38px] sm:text-7xl sm:leading-[72px] font-medium text-neutral-100 max-w-5xl tracking-tight mb-[24px] sm:mb-[32px] word-stagger">
-              <StaggeredWords text="The payments and access layer for robots." baseDelay={300} step={54} />
+              <StaggeredWords text="The Payments & Access Layer for Robots" baseDelay={300} step={54} />
             </h1>
-            <p className="relative z-10 text-base sm:text-2xl opacity-60 text-neutral-100 w-[634px] max-w-full leading-snug mb-[24px] sm:mb-[30px] word-stagger">
-              <StaggeredWords text="RELAYR — Stripe for Robots. Drop-in SDK for per-action billing, live access sessions, and instant settlement on Solana." baseDelay={900} step={33} />
+            <p className="relative z-10 text-base sm:text-2xl opacity-60 text-neutral-100 w-[760px] max-w-full leading-snug mb-[24px] sm:mb-[30px] word-stagger">
+              <StaggeredWords text="Stripe for Robots — Per-Action Billing, Live Access, Instant Settlement on Solana. Drop in the RELAYR SDK and turn any robot into a paid, on-chain product in minutes." baseDelay={900} step={33} />
             </p>
             <div className="relative z-10 w-[572px] max-w-full h-12 mb-[25px]">
               <div className="absolute inset-0 bg-neutral-900 outline outline-[1.30px] outline-white/10 rounded-xl flex items-center px-4 gap-3 anim-reveal-right" style={{ animationDelay: "1620ms", clipPath: "inset(0 100% 0 0)" }}>
