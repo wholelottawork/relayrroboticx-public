@@ -585,37 +585,37 @@ relayr.defineAction('draw', {
             transition={{ staggerChildren: 0.15, delayChildren: 0.1 }}
           >
             {[
-              <span key="t" className="text-3xl font-medium text-stone-950">Tech stack</span>,
-              <div key="bar" className="w-64 h-3 bg-stone-400/40 rounded-full relative overflow-hidden">
-                <div className="w-16 h-full bg-stone-950 rounded-full" />
+              <span key="t" className="text-3xl font-medium text-white">Tech stack</span>,
+              <div key="bar" className="w-64 h-3 bg-white/30 rounded-full relative overflow-hidden">
+                <div className="w-16 h-full bg-white rounded-full" />
               </div>,
-              <div key="logos" className="px-6 py-3 bg-stone-200/60 rounded-xl flex gap-6 items-center flex-wrap justify-center">
-                <span className="flex items-center gap-2 text-stone-950">
+              <div key="logos" className="px-6 py-3 bg-blue-400/60 rounded-xl flex gap-6 items-center flex-wrap justify-center">
+                <span className="flex items-center gap-2 text-white">
                   <SolanaMark className="h-6 w-6" />
                   <span className="text-base font-semibold tracking-tight">Solana</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <CreditCard className="h-5 w-5" />
                   <span className="text-base font-semibold tracking-tight">Solana Pay</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <ShieldCheck className="h-5 w-5" />
                   <span className="text-base font-semibold tracking-tight">Anchor</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <Zap className="h-5 w-5" />
                   <span className="text-base font-semibold tracking-tight">Helius</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <PhantomIcon size={22} className="rounded" />
                   <span className="text-base font-semibold tracking-tight">Phantom</span>
                 </span>
-                <span className="w-px h-6 bg-stone-400/50" />
-                <span className="flex items-center gap-2 text-stone-950">
+                <span className="w-px h-6 bg-white/30" />
+                <span className="flex items-center gap-2 text-white">
                   <SolflareIcon size={22} className="rounded" />
                   <span className="text-base font-semibold tracking-tight">Solflare</span>
                 </span>
