@@ -1409,7 +1409,7 @@ function FeatureCards() {
           <span className="text-4xl text-neutral-900 leading-none">
             <CountUp end={27000} duration={3200} active={countActive} />
           </span>
-          <span className="text-base text-neutral-900/80 leading-none pb-1">paid actions</span>
+          <span className="text-base text-neutral-900/80 leading-none pb-1">disputed actions</span>
         </div>
       </motion.div>
     </div>
