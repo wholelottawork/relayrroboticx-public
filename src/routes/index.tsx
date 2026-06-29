@@ -632,39 +632,12 @@ relayr.defineAction('draw', {
               </div>
             </motion.div>
 
-            {/* Right column - Announcement */}
-            <div className="w-full lg:w-[65%] flex flex-col relative pb-20">
-              <div className="flex justify-between items-center mb-6">
-                <WordsReveal as="h3" className="text-4xl text-neutral-100 block" text="Phase 1 — SDK + first operators" step={0.1} duration={0.6} />
-                <img src={whiteArrowUpRightUrl} alt="" width={28} height={28} />
-              </div>
-              <WordsReveal
-                as="p"
-                className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8 mb-6 block"
-                text="Weeks 1–5: RELAYR SDK live, first 5–10 operators integrated, fee-on-volume active, first revenue on the first paid action."
-                step={0.03}
-                delay={0.2}
-                duration={0.5}
-              />
-              <WordsReveal
-                as="p"
-                className="text-xl lg:text-2xl text-neutral-100 opacity-60 leading-8 mb-6 block"
-                text="Phase 2 (weeks 6–10): self-serve onboarding, reference adapters, the RLY reward module, and operator dashboards. Phase 3 (weeks 11–16): operator directory, validator dispute layer, supplier support."
-                step={0.03}
-                delay={0.4}
-                duration={0.5}
-              />
-              <WordsReveal
-                as="p"
-                className="text-xl lg:text-2xl text-neutral-100 opacity-40 leading-8 block"
-                text="Phase 4 (weeks 17–22): RLY staking, network fee-share, trust badges, fee discounts. Phase 5 (weeks 23–30): x402 machine-to-machine payments, agents hiring robots, global operators, privacy module."
-                step={0.025}
-                delay={0.6}
-                duration={0.5}
-              />
-              <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-black to-transparent pointer-events-none" />
+            {/* Right column - Cycling phases */}
+            <div className="w-full lg:w-[65%] flex flex-col relative">
+              <RoadmapCycle />
             </div>
           </div>
+
 
         </div>
       </section>
