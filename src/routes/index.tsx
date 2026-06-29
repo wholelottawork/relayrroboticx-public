@@ -166,11 +166,6 @@ function Index() {
               <img src={macDotUrl} alt="" width={60} height={12} />
             </div>
             <div className="flex items-center gap-2 sm:gap-4">
-              <ToolLucide Icon={Bot} className="anim-rise" style={{ animationDelay: "1140ms" }} />
-              <ToolLucide Icon={CreditCard} className="anim-rise" style={{ animationDelay: "1200ms" }} />
-              <ToolLucide Icon={Activity} className="anim-rise" style={{ animationDelay: "1260ms" }} />
-              <ToolLucide Icon={ShieldCheck} className="anim-rise" style={{ animationDelay: "1320ms" }} />
-              <ToolLucide Icon={Zap} className="anim-rise" style={{ animationDelay: "1380ms" }} />
             </div>
             <div className="flex-1" />
           </div>
@@ -1210,14 +1205,6 @@ function SolanaMark({ className }: { className?: string }) {
       </defs>
       <path fill="url(#sol-g)" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h318c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8h-318c-5.8 0-8.7-7-4.6-11.1l62.7-62.7zM64.6 3.8C67.1 1.4 70.4 0 73.8 0h318c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8h-318c-5.8 0-8.7-7-4.6-11.1L64.6 3.8zM333.7 120.1c-2.4-2.4-5.7-3.8-9.2-3.8h-318c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h318c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z" />
     </svg>
-  );
-}
-
-function ToolLucide({ Icon, className, style }: { Icon: React.ComponentType<{ className?: string; size?: number }>; className?: string; style?: React.CSSProperties }) {
-  return (
-    <div className={`size-9 relative bg-white/10 rounded-lg flex items-center justify-center text-neutral-100 ${className ?? ""}`} style={style}>
-      <Icon size={18} className="opacity-90" />
-    </div>
   );
 }
 
