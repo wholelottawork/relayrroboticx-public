@@ -132,9 +132,12 @@ function Index() {
               </a>
             ))}
           </nav>
-          <Link to="/dashboard" onClick={() => setMenuOpen(false)} className="mt-auto bg-white text-black rounded-lg py-4 text-base font-medium text-center">
-            Dashboard
-          </Link>
+          <div className="mt-auto flex flex-col gap-3">
+            <ConnectWalletButton className="w-full justify-center h-12 text-base" />
+            <Link to="/dashboard" onClick={() => setMenuOpen(false)} className="bg-white text-black rounded-lg py-4 text-base font-medium text-center">
+              Dashboard
+            </Link>
+          </div>
         </div>
       )}
 
