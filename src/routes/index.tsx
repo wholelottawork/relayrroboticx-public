@@ -361,14 +361,14 @@ function Index() {
             <WordsReveal
               as="h2"
               className="text-5xl lg:text-6xl leading-tight text-white"
-              text="Made for operators by builders"
+              text="From SDK to live revenue in four steps"
               step={0.08}
               duration={0.6}
             />
             <WordsReveal
               as="p"
               className="text-2xl opacity-60 text-neutral-100 max-w-[500px]"
-              text="RELAYR gives operators everything to charge, stream, prove and settle robot actions on Solana — without building payments, streaming, or rewards from scratch."
+              text="Install the SDK, define your actions, go live, get paid. You keep the majority of every transaction — RELAYR takes a small Stripe-like fee on volume."
               step={0.05}
               delay={0.3}
               duration={0.5}
@@ -381,10 +381,10 @@ function Index() {
               transition={{ duration: 0.6, delay: 0.8, ease: "easeOut" }}
             >
               <button className="bg-white text-black px-7 py-4 rounded-xl font-medium hover:bg-neutral-200 transition-colors">
-                How it works
+                Read the docs
               </button>
               <button className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
-                View SDK
+                Get the SDK
               </button>
             </motion.div>
           </div>
