@@ -441,7 +441,7 @@ function Index() {
                   <WordsReveal
                     as="h3"
                     className="text-5xl text-white max-w-[400px] leading-tight"
-                    text="Robots and rails together"
+                    text="Define an action. Ship it."
                     step={0.08}
                     delay={0.5}
                     duration={0.6}
@@ -461,11 +461,15 @@ function Index() {
                   delay={1.2}
                   speed={18}
                   text={`import { Relayr } from '@relayr/sdk';
-const relayr = new Relayr({ operatorWallet, robotId });
+const relayr = new Relayr({ operatorWallet, robotId, modules: ['pay','access','proof'] });
 
-relayr.onPaidAction('draw', async (cmd, ctx) => {
-  await myRobot.draw(cmd.image);
-  return ctx.proof({ outcome: 'success', clip: ctx.cameraClip });
+relayr.defineAction('draw', {
+  price: { usdc: 0.50 },
+  handler: async (cmd, ctx) => {
+    await myRobot.draw(cmd.image);
+    return ctx.proof({ outcome: 'success', clip: ctx.cameraClip });
+  },
+  reward: { rly: 5 }
 });`}
                 />
               </div>
