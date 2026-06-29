@@ -223,6 +223,7 @@ function Dashboard() {
             <GhostBtn onClick={() => toast.success("Webhook test fired", { description: "POST → https://your.app/webhook" })}>
               <Zap className="w-4 h-4" /> <span className="hidden sm:inline">Test webhook</span>
             </GhostBtn>
+            <ConnectWalletButton />
             <PrimaryBtn onClick={() => setShowRegister(true)}>
               <Plus className="w-4 h-4" /> <span className="hidden sm:inline">Register robot</span>
             </PrimaryBtn>
