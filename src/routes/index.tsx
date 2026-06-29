@@ -592,14 +592,14 @@ relayr.defineAction('draw', {
               <WordsReveal
                 as="h2"
                 className="text-5xl lg:text-6xl text-neutral-100 leading-tight block"
-                text="RELAYR updates and shipping log"
+                text="From first operator to machine economy"
                 step={0.08}
                 duration={0.6}
               />
               <WordsReveal
                 as="p"
                 className="text-xl lg:text-2xl opacity-60 text-neutral-100 leading-8 block"
-                text="RELAYR ships fast — new SDK modules, operator integrations, and network milestones land every month as the machine economy comes online."
+                text="A five-phase roadmap, weeks not years. SDK and first operators today; self-serve and rewards next; network, token and machine-to-machine payments soon after."
                 step={0.04}
                 delay={0.3}
                 duration={0.5}
@@ -613,7 +613,7 @@ relayr.defineAction('draw', {
               transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
               className="inline-flex shrink-0 bg-white text-black px-7 py-4 rounded-xl font-medium text-lg hover:bg-neutral-200 transition-colors"
             >
-              Read the docs
+              See the roadmap
             </motion.a>
           </div>
 
