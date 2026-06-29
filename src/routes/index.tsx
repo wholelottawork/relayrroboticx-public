@@ -86,9 +86,9 @@ function Index() {
           ))}
         </nav>
         <div className="ml-auto hidden md:block anim-pop" style={{ animationDelay: "900ms" }}>
-          <button className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
-            Get the SDK
-          </button>
+          <Link to="/dashboard" className="bg-white text-black rounded-lg py-[11px] px-[20px] text-[15px] font-medium hover:bg-neutral-200 transition-colors">
+            Dashboard
+          </Link>
         </div>
         {/* Mobile burger */}
         <button
