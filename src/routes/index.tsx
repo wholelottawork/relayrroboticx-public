@@ -6,7 +6,6 @@ import { Bot, CreditCard, Activity, ShieldCheck, Zap } from "lucide-react";
 import { ConnectWalletButton } from "@/components/connect-wallet";
 import { PhantomIcon, SolflareIcon } from "@/components/wallet-icons";
 import paymentKeyVideo from "@/assets/payment-key.mov.asset.json";
-import robotBgVideo from "@/assets/robot-bg.mp4.asset.json";
 const MEDIA = "https://qclay.design/lovable/codeba/";
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
 const BARS = "https://qclay.design/lovable/codeba/bars/";
@@ -693,14 +692,7 @@ relayr.defineAction('draw', {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.7, ease: "easeOut" }}
             >
-              <video
-                src={robotBgVideo.url}
-                autoPlay
-                loop
-                muted
-                playsInline
-                className="w-full aspect-[3/4] rounded-3xl overflow-hidden object-cover"
-              />
+              <SplineScene url="https://prod.spline.design/gaIU8UhKBOPeyrVU/scene.splinecode" />
             </motion.div>
 
             {/* Right column - Cycling phases */}
