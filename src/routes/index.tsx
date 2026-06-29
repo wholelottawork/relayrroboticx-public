@@ -51,9 +51,9 @@ export const Route = createFileRoute("/")({
 
 const navItems = [
   { label: "Product", active: true },
-  { label: "Our story", active: false },
-  { label: "Pricing", active: false },
-  { label: "Career", active: false },
+  { label: "How it works", active: false },
+  { label: "Tokenomics", active: false },
+  { label: "Roadmap", active: false },
 ];
 
 function Index() {
