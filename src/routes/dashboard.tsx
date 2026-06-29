@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion, AnimatePresence } from "framer-motion";
 import { Toaster } from "@/components/ui/sonner";
+import { ConnectWalletButton } from "@/components/connect-wallet";
 import { toast } from "sonner";
 import {
   Dialog,
