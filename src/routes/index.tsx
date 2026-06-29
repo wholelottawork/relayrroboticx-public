@@ -1139,6 +1139,14 @@ function ToolIcon({ src, className, style }: { src: string; className?: string; 
   );
 }
 
+function ToolLucide({ Icon, className, style }: { Icon: React.ComponentType<{ className?: string; size?: number }>; className?: string; style?: React.CSSProperties }) {
+  return (
+    <div className={`size-9 relative bg-white/10 rounded-lg flex items-center justify-center text-neutral-100 ${className ?? ""}`} style={style}>
+      <Icon size={18} className="opacity-90" />
+    </div>
+  );
+}
+
 function StaggeredWords({ text, baseDelay = 0, step = 90, active = true, groupSize = 1 }: { text: string; baseDelay?: number; step?: number; active?: boolean; groupSize?: number }) {
   const words = text.split(" ");
   return (
