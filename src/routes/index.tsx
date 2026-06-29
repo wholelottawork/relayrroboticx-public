@@ -5,6 +5,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Bot, CreditCard, Activity, ShieldCheck, Zap } from "lucide-react";
 import { ConnectWalletButton } from "@/components/connect-wallet";
 import { PhantomIcon, SolflareIcon } from "@/components/wallet-icons";
+import paymentKeyVideo from "@/assets/payment-key.mov.asset.json";
 const MEDIA = "https://qclay.design/lovable/codeba/";
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
 const BARS = "https://qclay.design/lovable/codeba/bars/";
