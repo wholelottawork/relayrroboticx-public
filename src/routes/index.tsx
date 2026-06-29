@@ -1006,12 +1006,7 @@ relayr.defineAction('draw', {
       {/* Final CTA */}
       <section className="relative overflow-hidden bg-black">
         <div className="absolute inset-0 z-0 opacity-60">
-          <iframe
-            src="https://my.spline.design/robotarm-md79MKL4l51462PQNLJoh4z4/"
-            title="Robot arm"
-            className="w-full h-full border-0"
-            loading="lazy"
-          />
+          <SplineScene url="https://prod.spline.design/nvtdZmhyJN0dgcvY/scene.splinecode" className="w-full h-full bg-blue-500" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-5 py-32 flex flex-col items-center text-center gap-10">
           <WordsReveal as="h2" className="text-5xl sm:text-7xl text-neutral-100 leading-tight max-w-4xl" text="Turn your robot into a paid product today" step={0.07} />
