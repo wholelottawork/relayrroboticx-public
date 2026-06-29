@@ -1718,7 +1718,7 @@ function FeatureCards() {
           ))}
         </motion.div>
         <motion.div
-          className="mt-6 w-full px-4 sm:px-0 sm:absolute sm:bottom-0 sm:w-1/2 sm:left-1/2 sm:h-[240px]"
+          className="mt-6 w-full px-4 sm:px-0 sm:absolute sm:bottom-0 sm:w-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:h-[240px]"
           initial={{ opacity: 0, y: 80 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
