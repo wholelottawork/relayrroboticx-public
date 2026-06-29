@@ -179,7 +179,7 @@ function Index() {
             <div className="relative z-10 w-[572px] max-w-full h-12 mb-[25px]">
               <div className="absolute inset-0 bg-neutral-900 outline outline-[1.30px] outline-white/10 rounded-xl flex items-center px-4 gap-3 anim-reveal-right" style={{ animationDelay: "1620ms", clipPath: "inset(0 100% 0 0)" }}>
                 <div className="w-5 shrink-0" />
-                <TypingPlaceholderInput placeholder="Map a robot action…" startDelay={2040} speed={70} />
+                <TypingPlaceholderInput placeholder="npm i @relayr/sdk" startDelay={2040} speed={70} />
                 <button className="bg-blue-500 hover:bg-blue-600 text-white text-sm font-medium rounded-lg h-8 px-4 transition-colors">
                   Generate
                 </button>
