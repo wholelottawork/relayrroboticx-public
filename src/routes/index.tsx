@@ -173,9 +173,6 @@ function Index() {
               <ToolLucide Icon={Zap} className="anim-rise" style={{ animationDelay: "1380ms" }} />
             </div>
             <div className="flex-1 flex items-center justify-end gap-4">
-              <button className="bg-blue-500 hover:bg-blue-600 text-white text-sm font-medium rounded-[10px] px-4 py-1.5 transition-colors anim-pop" style={{ animationDelay: "1440ms" }}>
-                Share
-              </button>
               <div className="flex items-center space-x-[-10px]">
                 <img src={srUrl} alt="Sr" width={36} height={36} className="relative z-0 outline outline-2 outline-stone-950 rounded-full anim-pop" style={{ animationDelay: "1500ms" }} />
                 <img src={nmUrl} alt="Nm" width={36} height={36} className="relative z-10 outline outline-2 outline-stone-950 rounded-full anim-pop" style={{ animationDelay: "1560ms" }} />
