@@ -150,11 +150,11 @@ function Index() {
               <img src={macDotUrl} alt="" width={60} height={12} />
             </div>
             <div className="flex items-center gap-2 sm:gap-4">
-              <ToolIcon src={typeUrl} className="anim-rise" style={{ animationDelay: "1140ms" }} />
-              <ToolIcon src={imagePlusUrl} className="anim-rise" style={{ animationDelay: "1200ms" }} />
-              <ToolIcon src={mousePointerUrl} className="anim-rise" style={{ animationDelay: "1260ms" }} />
-              <ToolIcon src={squareUrl} className="anim-rise" style={{ animationDelay: "1320ms" }} />
-              <ToolIcon src={plusUrl} className="anim-rise" style={{ animationDelay: "1380ms" }} />
+              <ToolLucide Icon={Bot} className="anim-rise" style={{ animationDelay: "1140ms" }} />
+              <ToolLucide Icon={CreditCard} className="anim-rise" style={{ animationDelay: "1200ms" }} />
+              <ToolLucide Icon={Activity} className="anim-rise" style={{ animationDelay: "1260ms" }} />
+              <ToolLucide Icon={ShieldCheck} className="anim-rise" style={{ animationDelay: "1320ms" }} />
+              <ToolLucide Icon={Zap} className="anim-rise" style={{ animationDelay: "1380ms" }} />
             </div>
             <div className="flex-1 flex items-center justify-end gap-4">
               <button className="bg-blue-500 hover:bg-blue-600 text-white text-sm font-medium rounded-[10px] px-4 py-1.5 transition-colors anim-pop" style={{ animationDelay: "1440ms" }}>
