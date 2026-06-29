@@ -60,14 +60,14 @@ const navItems = [
   { label: "Roadmap", active: false },
 ];
 
-function SplineScene({ url }: { url: string }) {
+function SplineScene({ url, className }: { url: string; className?: string }) {
   const [Component, setComponent] = useState<any>(null);
   useEffect(() => {
     import("@splinetool/react-spline").then((m) => setComponent(() => m.default));
   }, []);
-  if (!Component) return <div className="w-full aspect-[3/4] bg-blue-500 rounded-3xl overflow-hidden" />;
+  if (!Component) return <div className={className || "w-full aspect-[3/4] bg-blue-500 rounded-3xl overflow-hidden"} />;
   return (
-    <div className="rounded-3xl overflow-hidden bg-blue-500 aspect-[3/4]">
+    <div className={className || "rounded-3xl overflow-hidden bg-blue-500 aspect-[3/4]"}>
       <Component scene={url} className="w-full h-full" />
     </div>
   );
