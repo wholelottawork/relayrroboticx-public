@@ -532,7 +532,7 @@ relayr.defineAction('draw', {
                 { label: "Proof-of-action on Solana" },
                 { label: "RLY token rewards", dim: true },
               ]}
-              cta="Get the SDK"
+              cta="Open Dashboard"
               ctaClass="bg-neutral-900 text-white"
             />
             {/* Right plan */}
