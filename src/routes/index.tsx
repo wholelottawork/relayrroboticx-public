@@ -539,7 +539,7 @@ relayr.defineAction('draw', {
         <div className="rounded-3xl px-8 py-12 sm:px-20 sm:py-20 max-w-7xl mx-auto bg-blue-500">
           <WordsReveal
             as="h2"
-            className="text-5xl lg:text-6xl text-stone-950 text-center mb-20 block"
+            className="text-5xl lg:text-6xl text-white text-center mb-20 block"
             text="Fees, not subscriptions"
             step={0.1}
             duration={0.6}
@@ -1723,7 +1723,7 @@ function FeatureCards() {
         {...cardAnim(0.5)}
         onViewportEnter={() => setCountActive(true)}
         className="relative h-[520px] rounded-3xl overflow-hidden"
-        style={{ backgroundColor: "#D0C9B9" }}
+        className="bg-blue-500"
       >
         <div className="flex items-start justify-between p-6 pb-0">
           <div>
