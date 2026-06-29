@@ -65,9 +65,9 @@ function SplineScene({ url }: { url: string }) {
   useEffect(() => {
     import("@splinetool/react-spline").then((m) => setComponent(() => m.default));
   }, []);
-  if (!Component) return <div className="w-full aspect-[3/4] bg-neutral-900 rounded-3xl overflow-hidden" />;
+  if (!Component) return <div className="w-full aspect-[3/4] bg-blue-500 rounded-3xl overflow-hidden" />;
   return (
-    <div className="rounded-3xl overflow-hidden bg-neutral-900 aspect-[3/4]">
+    <div className="rounded-3xl overflow-hidden bg-blue-500 aspect-[3/4]">
       <Component scene={url} className="w-full h-full" />
     </div>
   );
