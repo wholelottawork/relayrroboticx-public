@@ -572,7 +572,7 @@ relayr.defineAction('draw', {
                 { label: "Verified-trust operator badge" },
               ]}
               cta="Talk to us"
-              ctaClass="bg-transparent text-stone-950 border border-stone-950/50"
+              ctaClass="bg-transparent text-white border border-white/50"
             />
           </div>
 
