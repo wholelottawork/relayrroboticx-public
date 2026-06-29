@@ -895,10 +895,10 @@ function StatsSection() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0 }}
         >
           <span className="text-6xl text-neutral-100">
-            <CountNumber to={47} start={inView} />%
+            1<span className="text-neutral-100/40"> SDK</span>
           </span>
           <p className="text-2xl text-neutral-100 opacity-40 max-w-[250px]">
-            lower fees than card processors on micro-charges
+            One install — payments, access, proof, and rewards
           </p>
         </motion.div>
 
@@ -911,10 +911,10 @@ function StatsSection() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
         >
           <span className="text-6xl text-neutral-100">
-            <CountNumber to={63} start={inView} />%
+            <CountNumber to={4} start={inView} /> <span className="text-neutral-100/40">modules</span>
           </span>
           <p className="text-2xl text-neutral-100 opacity-40 max-w-[340px]">
-            of new robotics operators want per-action billing
+            Pay, Access, Proof, and Rewards — drop-in and modular
           </p>
         </motion.div>
 
