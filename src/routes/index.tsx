@@ -60,14 +60,14 @@ const navItems = [
   { label: "Roadmap", active: false },
 ];
 
-function SplineScene({ url }: { url: string }) {
+function SplineScene({ url, className }: { url: string; className?: string }) {
   const [Component, setComponent] = useState<any>(null);
   useEffect(() => {
     import("@splinetool/react-spline").then((m) => setComponent(() => m.default));
   }, []);
-  if (!Component) return <div className="w-full aspect-[3/4] bg-blue-500 rounded-3xl overflow-hidden" />;
+  if (!Component) return <div className={className || "w-full aspect-[3/4] bg-blue-500 rounded-3xl overflow-hidden"} />;
   return (
-    <div className="rounded-3xl overflow-hidden bg-blue-500 aspect-[3/4]">
+    <div className={className || "rounded-3xl overflow-hidden bg-blue-500 aspect-[3/4]"}>
       <Component scene={url} className="w-full h-full" />
     </div>
   );
@@ -1003,8 +1003,11 @@ relayr.defineAction('draw', {
       </section>
 
       {/* Final CTA */}
-      <section className="bg-black">
-        <div className="max-w-7xl mx-auto px-5 py-32 flex flex-col items-center text-center gap-10">
+      <section className="relative overflow-hidden bg-black">
+        <div className="absolute inset-0 z-0 opacity-60">
+          <SplineScene url="https://my.spline.design/robotarm-md79MKL4l51462PQNLJoh4z4/" className="w-full h-full bg-blue-500" />
+        </div>
+        <div className="relative z-10 max-w-7xl mx-auto px-5 py-32 flex flex-col items-center text-center gap-10">
           <WordsReveal as="h2" className="text-5xl sm:text-7xl text-neutral-100 leading-tight max-w-4xl" text="Turn your robot into a paid product today" step={0.07} />
           <WordsReveal as="p" className="text-2xl text-neutral-100/60 max-w-2xl" text="Install the SDK in minutes. Define your actions. Start earning on Solana." delay={0.3} step={0.04} />
           <motion.div
