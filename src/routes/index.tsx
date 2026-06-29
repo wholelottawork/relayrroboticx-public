@@ -1708,8 +1708,10 @@ function FeatureCards() {
           transition={{ duration: 0.9, ease: "easeOut", delay: 0.5 }}
           style={{ x: "-50%" }}
         >
-          <video src={paymentKeyVideo.url} autoPlay loop muted playsInline className="w-full h-full object-cover object-center rounded-t-2xl" />
-          <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg">
+          <div className="absolute inset-x-6 bottom-0 h-[240px] rounded-t-2xl overflow-hidden border border-white/20 bg-black/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
+            <video src={paymentKeyVideo.url} autoPlay loop muted playsInline className="w-full h-full object-cover object-center" />
+          </div>
+          <button className="absolute top-10 -right-6 bg-white text-black text-sm font-medium rounded-lg px-3 py-1.5 shadow-lg z-10">
             Disputed
           </button>
         </motion.div>
