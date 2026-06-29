@@ -1,7 +1,7 @@
 import type * as React from "react";
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useTransform, animate, useInView as useInViewFM } from "framer-motion";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 const MEDIA = "https://qclay.design/lovable/codeba/";
 const ICONS = "https://qclay.design/lovable/codeba/icons/";
 const BARS = "https://qclay.design/lovable/codeba/bars/";
