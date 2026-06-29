@@ -166,11 +166,6 @@ function Index() {
               <img src={macDotUrl} alt="" width={60} height={12} />
             </div>
             <div className="flex items-center gap-2 sm:gap-4">
-              <ToolLucide Icon={Bot} className="anim-rise" style={{ animationDelay: "1140ms" }} />
-              <ToolLucide Icon={CreditCard} className="anim-rise" style={{ animationDelay: "1200ms" }} />
-              <ToolLucide Icon={Activity} className="anim-rise" style={{ animationDelay: "1260ms" }} />
-              <ToolLucide Icon={ShieldCheck} className="anim-rise" style={{ animationDelay: "1320ms" }} />
-              <ToolLucide Icon={Zap} className="anim-rise" style={{ animationDelay: "1380ms" }} />
             </div>
             <div className="flex-1" />
           </div>
