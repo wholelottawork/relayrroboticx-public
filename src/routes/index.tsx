@@ -927,7 +927,7 @@ function StatsSection() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.4 }}
         >
           <p className="text-4xl text-white leading-snug">
-            We helped{" "}
+            One SDK.{" "}
             <span className="relative inline-block align-baseline px-2 py-1">
               {/* white sweep bar */}
               <motion.span
@@ -939,7 +939,7 @@ function StatsSection() {
                 style={{ transformOrigin: "left center" }}
               />
               {/* white base text */}
-              <span className="relative font-medium text-white">earn revenue</span>
+              <span className="relative font-medium text-white">Four modules</span>
               {/* black overlay text revealed in sync with bar */}
               <motion.span
                 aria-hidden
@@ -948,10 +948,10 @@ function StatsSection() {
                 animate={inView ? { clipPath: "inset(0 0% 0 0)" } : { clipPath: "inset(0 100% 0 0)" }}
                 transition={{ duration: 0.91, delay: 1.55, ease: "linear" }}
               >
-                earn revenue
+                Four modules
               </motion.span>
             </span>{" "}
-            and portfolio products
+            — instant robot monetization.
           </p>
           {/* Animated cursor */}
           <motion.div
