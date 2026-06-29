@@ -266,7 +266,7 @@ function Index() {
                     </div>
                   </div>
                   <div className="flex justify-between w-full mt-3 relative z-10">
-                    <WordsReveal as="span" className="text-xs text-stone-950" text="Pr" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
+                    <WordsReveal as="span" className="text-xs text-white" text="Pr" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
                     <WordsReveal as="span" className="text-xs opacity-40" text="Sec" delay={0.9} step={0.048} duration={0.3} active={heroReady} />
                   </div>
                   <motion.div
