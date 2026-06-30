@@ -174,18 +174,12 @@ function Index() {
 
           {/* Hero content */}
           <div className="relative overflow-hidden mx-4 mb-0 border border-white/10 rounded-2xl flex flex-col items-center text-center pt-[64px] px-6 pb-0">
-            <img
-              src={bgAsset.url}
-              alt=""
-              aria-hidden
-              className="absolute inset-0 w-full h-full object-cover z-0"
-            />
-            <div className="absolute inset-0 bg-black/80 z-0" />
+            <div className="absolute inset-0 bg-black z-0" />
             <h1 className="relative z-10 text-[34px] leading-[38px] sm:text-7xl sm:leading-[72px] font-medium text-neutral-100 max-w-5xl tracking-tight mb-[24px] sm:mb-[32px] word-stagger">
               <StaggeredWords text="The Payments & Access Layer for Robots" baseDelay={300} step={54} />
             </h1>
             <p className="relative z-10 text-base sm:text-2xl opacity-60 text-neutral-100 w-[760px] max-w-full leading-snug mb-[24px] sm:mb-[30px] word-stagger">
-              <StaggeredWords text="Stripe for Robots — Per-Action Billing, Live Access, Instant Settlement on Solana. Drop in the RELAYR SDK and turn any robot into a paid, on-chain product in minutes." baseDelay={900} step={33} />
+              <StaggeredWords text="Stripe for Robots, Per-Action Billing, Live Access, Instant Settlement on Solana. Drop in the RELAYR SDK and turn any robot into a paid, on-chain product in minutes." baseDelay={900} step={33} />
             </p>
             <div className="relative z-10 w-[572px] max-w-full h-12 mb-[25px]">
               <div className="absolute inset-0 bg-neutral-900 outline outline-[1.30px] outline-white/10 rounded-xl flex items-center px-4 gap-3 anim-reveal-right" style={{ animationDelay: "1620ms", clipPath: "inset(0 100% 0 0)" }}>
@@ -994,17 +988,9 @@ relayr.defineAction('draw', {
 
       {/* Final CTA */}
       <section className="relative overflow-hidden bg-black">
-        <div className="absolute inset-0 z-0 opacity-60">
-          <iframe
-            src="https://my.spline.design/robotarm-md79MKL4l51462PQNLJoh4z4/"
-            title="Robot arm"
-            className="w-full h-full border-0"
-            loading="lazy"
-          />
-        </div>
         <div className="relative z-10 max-w-7xl mx-auto px-5 py-32 flex flex-col items-center text-center gap-10">
           <WordsReveal as="h2" className="text-5xl sm:text-7xl text-neutral-100 leading-tight max-w-4xl" text="Turn your robot into a paid product today" step={0.07} />
-          <WordsReveal as="p" className="text-2xl text-neutral-100/60 max-w-2xl" text="Install the SDK in minutes. Define your actions. Start earning on Solana." delay={0.3} step={0.04} />
+          <WordsReveal as="p" className="text-2xl text-neutral-100/60 max-w-2xl whitespace-nowrap" text="Install the SDK in minutes. Define your actions. Start earning on Solana." delay={0.3} step={0.04} />
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1021,7 +1007,7 @@ relayr.defineAction('draw', {
             <button className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
               Read the docs
             </button>
-            <button className="text-neutral-400 px-3 py-4 text-sm hover:text-neutral-100 transition-colors underline underline-offset-4">
+            <button className="bg-white/10 text-white px-7 py-4 rounded-xl font-medium hover:bg-white/20 transition-colors">
               Join the operator waitlist
             </button>
           </motion.div>
@@ -1495,9 +1481,9 @@ function SectionHeader() {
           text="Robot operators have no easy way to get paid. Every operator hits the same wall — payments, low-latency streaming, access control, fraud protection, and rewards. That's months of work unrelated to robotics."
         />
         <div className="flex items-center gap-4">
-          <button className="bg-white text-black rounded-xl px-5 py-4 text-[15px] font-medium hover:bg-neutral-200 transition-colors">
+          <Link to="/dashboard" className="bg-white text-black rounded-xl px-5 py-4 text-[15px] font-medium hover:bg-neutral-200 transition-colors">
             See the Operator Console
-          </button>
+          </Link>
           <span className="md:hidden text-base text-neutral-500">The Problem</span>
         </div>
       </motion.div>
@@ -1506,7 +1492,7 @@ function SectionHeader() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
-        className="hidden md:block text-xl text-neutral-500 text-right shrink-0"
+        className="hidden md:block text-xl font-bold text-neutral-500 text-right shrink-0"
       >
         The Problem
       </motion.p>
